@@ -1,0 +1,26 @@
+credentials: &credentials
+  host: ${DB_HOST_JORIE}
+  port: ${DB_PORT_JORIE}
+  user: ${DB_USER_JORIE}
+  password: ${DB_PASSWORD_JORIE}
+
+databases:
+  internal:
+    <<: *credentials
+    database: ${DB_NAME_INTERNAL_JORIE}
+    
+  staging:
+    <<: *credentials
+    database: ${DB_NAME_STAGING_JORIE}
+
+  odhsi:
+    <<: *credentials
+    database: ${DB_NAME_ODHSI_JORIE}
+
+  output:
+    <<: *credentials
+    database: ${DB_NAME_OUTPUT_JORIE}
+
+  mapping:
+    <<: *credentials
+    database: ${DB_NAME_MAPPING_JORIE}

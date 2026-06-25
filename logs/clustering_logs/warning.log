@@ -1,0 +1,761 @@
+2025-02-11 18:11:30 - [ERROR] - [MainProcess] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:95 - c:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\clustering\prepare_data.py - Failed to prepare data for clustering
+Traceback (most recent call last):
+  File "c:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\clustering\prepare_data.py", line 48, in prepare_data_for_clustering
+    conditions = staging_data["PatientDiagnosis"]
+                 ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable
+2025-02-11 18:13:45 - [ERROR] - [MainProcess] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:97 - c:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\clustering\prepare_data.py - Failed to prepare data for clustering
+Traceback (most recent call last):
+  File "c:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\clustering\prepare_data.py", line 54, in prepare_data_for_clustering
+    conditions_clusters = conditions[["MRN", "Value"]].copy()
+                          ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\pandas\core\frame.py", line 4108, in __getitem__
+    indexer = self.columns._get_indexer_strict(key, "columns")[1]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6200, in _get_indexer_strict
+    self._raise_if_missing(keyarr, indexer, axis_name)
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6249, in _raise_if_missing
+    raise KeyError(f"None of [{key}] are in the [{axis_name}]")
+KeyError: "None of [Index(['MRN', 'Value'], dtype='object')] are in the [columns]"
+2025-02-11 19:04:32 - [ERROR] - [MainProcess] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:102 - c:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\clustering\prepare_data.py - Failed to prepare data for clustering
+Traceback (most recent call last):
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\mysql\connector\connection_cext.py", line 755, in cmd_query
+    self._cmysql.query(
+_mysql_connector.MySQLInterfaceError: Table 'odhsi_db.condition_occurence' doesn't exist
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\default.py", line 942, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\mysql\connector\cursor_cext.py", line 351, in execute
+    self._connection.cmd_query(
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\mysql\connector\opentelemetry\context_propagation.py", line 97, in wrapper
+    return method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\mysql\connector\connection_cext.py", line 763, in cmd_query
+    raise get_mysql_exception(
+mysql.connector.errors.ProgrammingError: 1146 (42S02): Table 'odhsi_db.condition_occurence' doesn't exist
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\clustering\prepare_data.py", line 43, in prepare_data_for_clustering
+    stagingODHSI.load_odhsi_data(["condition_occurence", "person"])
+  File "c:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\onboarding\scripts\staging_to_odhsi.py", line 140, in load_odhsi_data
+    self.odhsi_data[table] = pd.read_sql(f'SELECT * FROM {table}', self.odhsi_engine)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\pandas\io\sql.py", line 734, in read_sql
+    return pandas_sql.read_query(
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\pandas\io\sql.py", line 1836, in read_query
+    result = self.execute(sql, params)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\pandas\io\sql.py", line 1659, in execute
+    return self.con.exec_driver_sql(sql, *args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1776, in exec_driver_sql
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1843, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1983, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2352, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\default.py", line 942, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\mysql\connector\cursor_cext.py", line 351, in execute
+    self._connection.cmd_query(
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\mysql\connector\opentelemetry\context_propagation.py", line 97, in wrapper
+    return method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\mysql\connector\connection_cext.py", line 763, in cmd_query
+    raise get_mysql_exception(
+sqlalchemy.exc.ProgrammingError: (mysql.connector.errors.ProgrammingError) 1146 (42S02): Table 'odhsi_db.condition_occurence' doesn't exist
+[SQL: SELECT * FROM condition_occurence]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-02-11 19:05:21 - [ERROR] - [MainProcess] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:102 - c:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\clustering\prepare_data.py - Failed to prepare data for clustering
+Traceback (most recent call last):
+  File "c:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\clustering\prepare_data.py", line 48, in prepare_data_for_clustering
+    conditions = staging_data["condition_occurrence"]
+                 ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'condition_occurrence'
+2025-02-11 19:05:50 - [ERROR] - [MainProcess] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:102 - c:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\clustering\prepare_data.py - Failed to prepare data for clustering
+Traceback (most recent call last):
+  File "c:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\clustering\prepare_data.py", line 93, in prepare_data_for_clustering
+    patients[["MRN"]].rename(columns={'MRN': 'person_id'}),
+    ~~~~~~~~^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\pandas\core\frame.py", line 4108, in __getitem__
+    indexer = self.columns._get_indexer_strict(key, "columns")[1]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6200, in _get_indexer_strict
+    self._raise_if_missing(keyarr, indexer, axis_name)
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6249, in _raise_if_missing
+    raise KeyError(f"None of [{key}] are in the [{axis_name}]")
+KeyError: "None of [Index(['MRN'], dtype='object')] are in the [columns]"
+2025-02-11 20:34:43 - [ERROR] - [MainProcess] - [MainThread] - prepare_data:prepare_data:save_transformed_data:169 - c:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\clustering\scripts\prepare_data.py - Failed to save transformed data
+Traceback (most recent call last):
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\mysql\connector\connection_cext.py", line 365, in _open_connection
+    self._cmysql.connect(**cnx_kwargs)
+_mysql_connector.MySQLInterfaceError: Unknown database 'clustering_db'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 146, in __init__
+    self._dbapi_connection = engine.raw_connection()
+                             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 3298, in raw_connection
+    return self.pool.connect()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 449, in connect
+    return _ConnectionFairy._checkout(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 1263, in _checkout
+    fairy = _ConnectionRecord.checkout(pool)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 712, in checkout
+    rec = pool._do_get()
+          ^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\pool\impl.py", line 179, in _do_get
+    with util.safe_reraise():
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\pool\impl.py", line 177, in _do_get
+    return self._create_connection()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 390, in _create_connection
+    return _ConnectionRecord(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 674, in __init__
+    self.__connect()
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 900, in __connect
+    with util.safe_reraise():
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 896, in __connect
+    self.dbapi_connection = connection = pool._invoke_creator(self)
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\create.py", line 646, in connect
+    return dialect.connect(*cargs, **cparams)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\default.py", line 622, in connect
+    return self.loaded_dbapi.connect(*cargs, **cparams)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\mysql\connector\pooling.py", line 322, in connect
+    return CMySQLConnection(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\mysql\connector\connection_cext.py", line 153, in __init__
+    self.connect(**kwargs)
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\mysql\connector\abstracts.py", line 1529, in connect
+    self._open_connection()
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\mysql\connector\connection_cext.py", line 370, in _open_connection
+    raise get_mysql_exception(
+mysql.connector.errors.ProgrammingError: 1049 (42000): Unknown database 'clustering_db'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\clustering\scripts\prepare_data.py", line 159, in save_transformed_data
+    self.transformed_data.to_sql(
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\pandas\util\_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\pandas\core\generic.py", line 3087, in to_sql
+    return sql.to_sql(
+           ^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\pandas\io\sql.py", line 841, in to_sql
+    with pandasSQL_builder(con, schema=schema, need_transaction=True) as pandas_sql:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\pandas\io\sql.py", line 906, in pandasSQL_builder
+    return SQLDatabase(con, schema, need_transaction)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\pandas\io\sql.py", line 1636, in __init__
+    con = self.exit_stack.enter_context(con.connect())
+                                        ^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 3274, in connect
+    return self._connection_cls(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 148, in __init__
+    Connection._handle_dbapi_exception_noconnection(
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2439, in _handle_dbapi_exception_noconnection
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 146, in __init__
+    self._dbapi_connection = engine.raw_connection()
+                             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 3298, in raw_connection
+    return self.pool.connect()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 449, in connect
+    return _ConnectionFairy._checkout(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 1263, in _checkout
+    fairy = _ConnectionRecord.checkout(pool)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 712, in checkout
+    rec = pool._do_get()
+          ^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\pool\impl.py", line 179, in _do_get
+    with util.safe_reraise():
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\pool\impl.py", line 177, in _do_get
+    return self._create_connection()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 390, in _create_connection
+    return _ConnectionRecord(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 674, in __init__
+    self.__connect()
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 900, in __connect
+    with util.safe_reraise():
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 896, in __connect
+    self.dbapi_connection = connection = pool._invoke_creator(self)
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\create.py", line 646, in connect
+    return dialect.connect(*cargs, **cparams)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\default.py", line 622, in connect
+    return self.loaded_dbapi.connect(*cargs, **cparams)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\mysql\connector\pooling.py", line 322, in connect
+    return CMySQLConnection(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\mysql\connector\connection_cext.py", line 153, in __init__
+    self.connect(**kwargs)
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\mysql\connector\abstracts.py", line 1529, in connect
+    self._open_connection()
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\mysql\connector\connection_cext.py", line 370, in _open_connection
+    raise get_mysql_exception(
+sqlalchemy.exc.ProgrammingError: (mysql.connector.errors.ProgrammingError) 1049 (42000): Unknown database 'clustering_db'
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-02-11 20:34:44 - [ERROR] - [MainProcess] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:56 - c:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\clustering\run_clustering.py - Clustering pipeline failed
+Traceback (most recent call last):
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\mysql\connector\connection_cext.py", line 365, in _open_connection
+    self._cmysql.connect(**cnx_kwargs)
+_mysql_connector.MySQLInterfaceError: Unknown database 'clustering_db'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 146, in __init__
+    self._dbapi_connection = engine.raw_connection()
+                             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 3298, in raw_connection
+    return self.pool.connect()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 449, in connect
+    return _ConnectionFairy._checkout(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 1263, in _checkout
+    fairy = _ConnectionRecord.checkout(pool)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 712, in checkout
+    rec = pool._do_get()
+          ^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\pool\impl.py", line 179, in _do_get
+    with util.safe_reraise():
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\pool\impl.py", line 177, in _do_get
+    return self._create_connection()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 390, in _create_connection
+    return _ConnectionRecord(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 674, in __init__
+    self.__connect()
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 900, in __connect
+    with util.safe_reraise():
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 896, in __connect
+    self.dbapi_connection = connection = pool._invoke_creator(self)
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\create.py", line 646, in connect
+    return dialect.connect(*cargs, **cparams)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\default.py", line 622, in connect
+    return self.loaded_dbapi.connect(*cargs, **cparams)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\mysql\connector\pooling.py", line 322, in connect
+    return CMySQLConnection(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\mysql\connector\connection_cext.py", line 153, in __init__
+    self.connect(**kwargs)
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\mysql\connector\abstracts.py", line 1529, in connect
+    self._open_connection()
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\mysql\connector\connection_cext.py", line 370, in _open_connection
+    raise get_mysql_exception(
+mysql.connector.errors.ProgrammingError: 1049 (42000): Unknown database 'clustering_db'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\clustering\run_clustering.py", line 46, in run_clustering_pipeline
+    data_prep.save_transformed_data()
+  File "c:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\clustering\scripts\prepare_data.py", line 159, in save_transformed_data
+    self.transformed_data.to_sql(
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\pandas\util\_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\pandas\core\generic.py", line 3087, in to_sql
+    return sql.to_sql(
+           ^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\pandas\io\sql.py", line 841, in to_sql
+    with pandasSQL_builder(con, schema=schema, need_transaction=True) as pandas_sql:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\pandas\io\sql.py", line 906, in pandasSQL_builder
+    return SQLDatabase(con, schema, need_transaction)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\pandas\io\sql.py", line 1636, in __init__
+    con = self.exit_stack.enter_context(con.connect())
+                                        ^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 3274, in connect
+    return self._connection_cls(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 148, in __init__
+    Connection._handle_dbapi_exception_noconnection(
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2439, in _handle_dbapi_exception_noconnection
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 146, in __init__
+    self._dbapi_connection = engine.raw_connection()
+                             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 3298, in raw_connection
+    return self.pool.connect()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 449, in connect
+    return _ConnectionFairy._checkout(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 1263, in _checkout
+    fairy = _ConnectionRecord.checkout(pool)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 712, in checkout
+    rec = pool._do_get()
+          ^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\pool\impl.py", line 179, in _do_get
+    with util.safe_reraise():
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\pool\impl.py", line 177, in _do_get
+    return self._create_connection()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 390, in _create_connection
+    return _ConnectionRecord(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 674, in __init__
+    self.__connect()
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 900, in __connect
+    with util.safe_reraise():
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 896, in __connect
+    self.dbapi_connection = connection = pool._invoke_creator(self)
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\create.py", line 646, in connect
+    return dialect.connect(*cargs, **cparams)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\default.py", line 622, in connect
+    return self.loaded_dbapi.connect(*cargs, **cparams)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\mysql\connector\pooling.py", line 322, in connect
+    return CMySQLConnection(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\mysql\connector\connection_cext.py", line 153, in __init__
+    self.connect(**kwargs)
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\mysql\connector\abstracts.py", line 1529, in connect
+    self._open_connection()
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\mysql\connector\connection_cext.py", line 370, in _open_connection
+    raise get_mysql_exception(
+sqlalchemy.exc.ProgrammingError: (mysql.connector.errors.ProgrammingError) 1049 (42000): Unknown database 'clustering_db'
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-02-11 20:44:59 - [ERROR] - [MainProcess] - [MainThread] - cluster_data:cluster_data:save_results:150 - c:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\clustering\scripts\cluster_data.py - Failed to save clustering results
+Traceback (most recent call last):
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\mysql\connector\connection_cext.py", line 755, in cmd_query
+    self._cmysql.query(
+_mysql_connector.MySQLInterfaceError: BLOB/TEXT column 'feature' used in key specification without a key length
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\default.py", line 942, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\mysql\connector\cursor_cext.py", line 351, in execute
+    self._connection.cmd_query(
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\mysql\connector\opentelemetry\context_propagation.py", line 97, in wrapper
+    return method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\mysql\connector\connection_cext.py", line 763, in cmd_query
+    raise get_mysql_exception(
+mysql.connector.errors.ProgrammingError: 1170 (42000): BLOB/TEXT column 'feature' used in key specification without a key length
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\clustering\scripts\cluster_data.py", line 136, in save_results
+    self.cluster_results.to_sql('clustering_results', self.clustering_engine,
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\pandas\util\_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\pandas\core\generic.py", line 3087, in to_sql
+    return sql.to_sql(
+           ^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\pandas\io\sql.py", line 842, in to_sql
+    return pandas_sql.to_sql(
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\pandas\io\sql.py", line 2008, in to_sql
+    table = self.prep_table(
+            ^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\pandas\io\sql.py", line 1912, in prep_table
+    table.create()
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\pandas\io\sql.py", line 995, in create
+    self._execute_create()
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\pandas\io\sql.py", line 981, in _execute_create
+    self.table.create(bind=self.pd_sql.con)
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\sql\schema.py", line 1287, in create
+    bind._run_ddl_visitor(ddl.SchemaGenerator, self, checkfirst=checkfirst)
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2456, in _run_ddl_visitor
+    visitorcallable(self.dialect, self, **kwargs).traverse_single(element)
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\sql\visitors.py", line 664, in traverse_single
+    return meth(obj, **kw)
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\sql\ddl.py", line 970, in visit_table
+    self.traverse_single(index, create_ok=True)
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\sql\visitors.py", line 664, in traverse_single
+    return meth(obj, **kw)
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\sql\ddl.py", line 1007, in visit_index
+    CreateIndex(index)._invoke_with(self.connection)
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\sql\ddl.py", line 314, in _invoke_with
+    return bind.execute(self)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1416, in execute
+    return meth(
+           ^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\sql\ddl.py", line 180, in _execute_on_connection
+    return connection._execute_ddl(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1527, in _execute_ddl
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1843, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1983, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2352, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\default.py", line 942, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\mysql\connector\cursor_cext.py", line 351, in execute
+    self._connection.cmd_query(
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\mysql\connector\opentelemetry\context_propagation.py", line 97, in wrapper
+    return method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\mysql\connector\connection_cext.py", line 763, in cmd_query
+    raise get_mysql_exception(
+sqlalchemy.exc.ProgrammingError: (mysql.connector.errors.ProgrammingError) 1170 (42000): BLOB/TEXT column 'feature' used in key specification without a key length
+[SQL: CREATE INDEX ix_clustering_results_feature ON clustering_results (feature)]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-02-11 20:45:00 - [ERROR] - [MainProcess] - [MainThread] - cluster_data:cluster_data:run_clustering_analysis:163 - c:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\clustering\scripts\cluster_data.py - Failed to complete clustering analysis
+Traceback (most recent call last):
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\mysql\connector\connection_cext.py", line 755, in cmd_query
+    self._cmysql.query(
+_mysql_connector.MySQLInterfaceError: BLOB/TEXT column 'feature' used in key specification without a key length
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\default.py", line 942, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\mysql\connector\cursor_cext.py", line 351, in execute
+    self._connection.cmd_query(
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\mysql\connector\opentelemetry\context_propagation.py", line 97, in wrapper
+    return method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\mysql\connector\connection_cext.py", line 763, in cmd_query
+    raise get_mysql_exception(
+mysql.connector.errors.ProgrammingError: 1170 (42000): BLOB/TEXT column 'feature' used in key specification without a key length
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\clustering\scripts\cluster_data.py", line 160, in run_clustering_analysis
+    self.save_results(debug)
+  File "c:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\clustering\scripts\cluster_data.py", line 136, in save_results
+    self.cluster_results.to_sql('clustering_results', self.clustering_engine,
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\pandas\util\_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\pandas\core\generic.py", line 3087, in to_sql
+    return sql.to_sql(
+           ^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\pandas\io\sql.py", line 842, in to_sql
+    return pandas_sql.to_sql(
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\pandas\io\sql.py", line 2008, in to_sql
+    table = self.prep_table(
+            ^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\pandas\io\sql.py", line 1912, in prep_table
+    table.create()
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\pandas\io\sql.py", line 995, in create
+    self._execute_create()
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\pandas\io\sql.py", line 981, in _execute_create
+    self.table.create(bind=self.pd_sql.con)
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\sql\schema.py", line 1287, in create
+    bind._run_ddl_visitor(ddl.SchemaGenerator, self, checkfirst=checkfirst)
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2456, in _run_ddl_visitor
+    visitorcallable(self.dialect, self, **kwargs).traverse_single(element)
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\sql\visitors.py", line 664, in traverse_single
+    return meth(obj, **kw)
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\sql\ddl.py", line 970, in visit_table
+    self.traverse_single(index, create_ok=True)
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\sql\visitors.py", line 664, in traverse_single
+    return meth(obj, **kw)
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\sql\ddl.py", line 1007, in visit_index
+    CreateIndex(index)._invoke_with(self.connection)
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\sql\ddl.py", line 314, in _invoke_with
+    return bind.execute(self)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1416, in execute
+    return meth(
+           ^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\sql\ddl.py", line 180, in _execute_on_connection
+    return connection._execute_ddl(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1527, in _execute_ddl
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1843, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1983, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2352, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\default.py", line 942, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\mysql\connector\cursor_cext.py", line 351, in execute
+    self._connection.cmd_query(
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\mysql\connector\opentelemetry\context_propagation.py", line 97, in wrapper
+    return method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\mysql\connector\connection_cext.py", line 763, in cmd_query
+    raise get_mysql_exception(
+sqlalchemy.exc.ProgrammingError: (mysql.connector.errors.ProgrammingError) 1170 (42000): BLOB/TEXT column 'feature' used in key specification without a key length
+[SQL: CREATE INDEX ix_clustering_results_feature ON clustering_results (feature)]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-02-11 20:45:00 - [ERROR] - [MainProcess] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:56 - c:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\clustering\run_clustering.py - Clustering pipeline failed
+Traceback (most recent call last):
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\mysql\connector\connection_cext.py", line 755, in cmd_query
+    self._cmysql.query(
+_mysql_connector.MySQLInterfaceError: BLOB/TEXT column 'feature' used in key specification without a key length
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\default.py", line 942, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\mysql\connector\cursor_cext.py", line 351, in execute
+    self._connection.cmd_query(
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\mysql\connector\opentelemetry\context_propagation.py", line 97, in wrapper
+    return method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\mysql\connector\connection_cext.py", line 763, in cmd_query
+    raise get_mysql_exception(
+mysql.connector.errors.ProgrammingError: 1170 (42000): BLOB/TEXT column 'feature' used in key specification without a key length
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\clustering\run_clustering.py", line 51, in run_clustering_pipeline
+    clustering.run_clustering_analysis(transformed_data, debug=debug)
+  File "c:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\clustering\scripts\cluster_data.py", line 160, in run_clustering_analysis
+    self.save_results(debug)
+  File "c:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\clustering\scripts\cluster_data.py", line 136, in save_results
+    self.cluster_results.to_sql('clustering_results', self.clustering_engine,
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\pandas\util\_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\pandas\core\generic.py", line 3087, in to_sql
+    return sql.to_sql(
+           ^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\pandas\io\sql.py", line 842, in to_sql
+    return pandas_sql.to_sql(
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\pandas\io\sql.py", line 2008, in to_sql
+    table = self.prep_table(
+            ^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\pandas\io\sql.py", line 1912, in prep_table
+    table.create()
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\pandas\io\sql.py", line 995, in create
+    self._execute_create()
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\pandas\io\sql.py", line 981, in _execute_create
+    self.table.create(bind=self.pd_sql.con)
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\sql\schema.py", line 1287, in create
+    bind._run_ddl_visitor(ddl.SchemaGenerator, self, checkfirst=checkfirst)
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2456, in _run_ddl_visitor
+    visitorcallable(self.dialect, self, **kwargs).traverse_single(element)
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\sql\visitors.py", line 664, in traverse_single
+    return meth(obj, **kw)
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\sql\ddl.py", line 970, in visit_table
+    self.traverse_single(index, create_ok=True)
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\sql\visitors.py", line 664, in traverse_single
+    return meth(obj, **kw)
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\sql\ddl.py", line 1007, in visit_index
+    CreateIndex(index)._invoke_with(self.connection)
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\sql\ddl.py", line 314, in _invoke_with
+    return bind.execute(self)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1416, in execute
+    return meth(
+           ^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\sql\ddl.py", line 180, in _execute_on_connection
+    return connection._execute_ddl(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1527, in _execute_ddl
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1843, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1983, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2352, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1964, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\sqlalchemy\engine\default.py", line 942, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\mysql\connector\cursor_cext.py", line 351, in execute
+    self._connection.cmd_query(
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\mysql\connector\opentelemetry\context_propagation.py", line 97, in wrapper
+    return method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\agage\Downloads\Internship Work\Projects\Jorie Pipeline\.venv\Lib\site-packages\mysql\connector\connection_cext.py", line 763, in cmd_query
+    raise get_mysql_exception(
+sqlalchemy.exc.ProgrammingError: (mysql.connector.errors.ProgrammingError) 1170 (42000): BLOB/TEXT column 'feature' used in key specification without a key length
+[SQL: CREATE INDEX ix_clustering_results_feature ON clustering_results (feature)]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-12-02 13:28:28 - [ERROR] - [MainProcess] - [MainThread] - prepare_data:prepare_data:save_transformed_data:172 - C:\Users\admin\OneDrive - Aidwise Private Ltd\Jorie-Pipeline\deliverables\clustering\scripts\prepare_data.py - Failed to save transformed data
+Traceback (most recent call last):
+  File "C:\Users\admin\OneDrive - Aidwise Private Ltd\Jorie-Pipeline\deliverables\clustering\scripts\prepare_data.py", line 162, in save_transformed_data
+    self.transformed_data.to_sql(
+  File "C:\Users\admin\OneDrive - Aidwise Private Ltd\Jorie-Pipeline\venv\Lib\site-packages\pandas\util\_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\OneDrive - Aidwise Private Ltd\Jorie-Pipeline\venv\Lib\site-packages\pandas\core\generic.py", line 3087, in to_sql
+    return sql.to_sql(
+           ^^^^^^^^^^^
+  File "C:\Users\admin\OneDrive - Aidwise Private Ltd\Jorie-Pipeline\venv\Lib\site-packages\pandas\io\sql.py", line 842, in to_sql
+    return pandas_sql.to_sql(
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\OneDrive - Aidwise Private Ltd\Jorie-Pipeline\venv\Lib\site-packages\pandas\io\sql.py", line 2008, in to_sql
+    table = self.prep_table(
+            ^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\OneDrive - Aidwise Private Ltd\Jorie-Pipeline\venv\Lib\site-packages\pandas\io\sql.py", line 1902, in prep_table
+    table = SQLTable(
+            ^^^^^^^^^
+  File "C:\Users\admin\OneDrive - Aidwise Private Ltd\Jorie-Pipeline\venv\Lib\site-packages\pandas\io\sql.py", line 958, in __init__
+    self.table = self._create_table_setup()
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\OneDrive - Aidwise Private Ltd\Jorie-Pipeline\venv\Lib\site-packages\pandas\io\sql.py", line 1285, in _create_table_setup
+    return Table(self.name, meta, *columns, schema=schema)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 2, in __new__
+  File "C:\Users\admin\OneDrive - Aidwise Private Ltd\Jorie-Pipeline\venv\Lib\site-packages\sqlalchemy\util\deprecations.py", line 281, in warned
+    return fn(*args, **kwargs)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\OneDrive - Aidwise Private Ltd\Jorie-Pipeline\venv\Lib\site-packages\sqlalchemy\sql\schema.py", line 428, in __new__
+    return cls._new(*args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\OneDrive - Aidwise Private Ltd\Jorie-Pipeline\venv\Lib\site-packages\sqlalchemy\sql\schema.py", line 482, in _new
+    with util.safe_reraise():
+         ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\OneDrive - Aidwise Private Ltd\Jorie-Pipeline\venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\admin\OneDrive - Aidwise Private Ltd\Jorie-Pipeline\venv\Lib\site-packages\sqlalchemy\sql\schema.py", line 478, in _new
+    table.__init__(name, metadata, *args, _no_init=False, **kw)
+  File "C:\Users\admin\OneDrive - Aidwise Private Ltd\Jorie-Pipeline\venv\Lib\site-packages\sqlalchemy\sql\schema.py", line 872, in __init__
+    self._init_items(
+  File "C:\Users\admin\OneDrive - Aidwise Private Ltd\Jorie-Pipeline\venv\Lib\site-packages\sqlalchemy\sql\schema.py", line 232, in _init_items
+    spwd(self, **kw)
+  File "C:\Users\admin\OneDrive - Aidwise Private Ltd\Jorie-Pipeline\venv\Lib\site-packages\sqlalchemy\sql\base.py", line 1321, in _set_parent_with_dispatch
+    self._set_parent(parent, **kw)
+  File "C:\Users\admin\OneDrive - Aidwise Private Ltd\Jorie-Pipeline\venv\Lib\site-packages\sqlalchemy\sql\schema.py", line 2323, in _set_parent
+    raise exc.ArgumentError(
+sqlalchemy.exc.ArgumentError: Column must be constructed with a non-blank name or assign a non-blank .name before adding to a Table.
+2025-12-02 13:28:29 - [ERROR] - [MainProcess] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:56 - C:\Users\admin\OneDrive - Aidwise Private Ltd\Jorie-Pipeline\deliverables\clustering\run_clustering.py - Clustering pipeline failed
+Traceback (most recent call last):
+  File "C:\Users\admin\OneDrive - Aidwise Private Ltd\Jorie-Pipeline\deliverables\clustering\run_clustering.py", line 46, in run_clustering_pipeline
+    data_prep.save_transformed_data()
+  File "C:\Users\admin\OneDrive - Aidwise Private Ltd\Jorie-Pipeline\deliverables\clustering\scripts\prepare_data.py", line 162, in save_transformed_data
+    self.transformed_data.to_sql(
+  File "C:\Users\admin\OneDrive - Aidwise Private Ltd\Jorie-Pipeline\venv\Lib\site-packages\pandas\util\_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\OneDrive - Aidwise Private Ltd\Jorie-Pipeline\venv\Lib\site-packages\pandas\core\generic.py", line 3087, in to_sql
+    return sql.to_sql(
+           ^^^^^^^^^^^
+  File "C:\Users\admin\OneDrive - Aidwise Private Ltd\Jorie-Pipeline\venv\Lib\site-packages\pandas\io\sql.py", line 842, in to_sql
+    return pandas_sql.to_sql(
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\OneDrive - Aidwise Private Ltd\Jorie-Pipeline\venv\Lib\site-packages\pandas\io\sql.py", line 2008, in to_sql
+    table = self.prep_table(
+            ^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\OneDrive - Aidwise Private Ltd\Jorie-Pipeline\venv\Lib\site-packages\pandas\io\sql.py", line 1902, in prep_table
+    table = SQLTable(
+            ^^^^^^^^^
+  File "C:\Users\admin\OneDrive - Aidwise Private Ltd\Jorie-Pipeline\venv\Lib\site-packages\pandas\io\sql.py", line 958, in __init__
+    self.table = self._create_table_setup()
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\OneDrive - Aidwise Private Ltd\Jorie-Pipeline\venv\Lib\site-packages\pandas\io\sql.py", line 1285, in _create_table_setup
+    return Table(self.name, meta, *columns, schema=schema)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 2, in __new__
+  File "C:\Users\admin\OneDrive - Aidwise Private Ltd\Jorie-Pipeline\venv\Lib\site-packages\sqlalchemy\util\deprecations.py", line 281, in warned
+    return fn(*args, **kwargs)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\OneDrive - Aidwise Private Ltd\Jorie-Pipeline\venv\Lib\site-packages\sqlalchemy\sql\schema.py", line 428, in __new__
+    return cls._new(*args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\OneDrive - Aidwise Private Ltd\Jorie-Pipeline\venv\Lib\site-packages\sqlalchemy\sql\schema.py", line 482, in _new
+    with util.safe_reraise():
+         ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\OneDrive - Aidwise Private Ltd\Jorie-Pipeline\venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\admin\OneDrive - Aidwise Private Ltd\Jorie-Pipeline\venv\Lib\site-packages\sqlalchemy\sql\schema.py", line 478, in _new
+    table.__init__(name, metadata, *args, _no_init=False, **kw)
+  File "C:\Users\admin\OneDrive - Aidwise Private Ltd\Jorie-Pipeline\venv\Lib\site-packages\sqlalchemy\sql\schema.py", line 872, in __init__
+    self._init_items(
+  File "C:\Users\admin\OneDrive - Aidwise Private Ltd\Jorie-Pipeline\venv\Lib\site-packages\sqlalchemy\sql\schema.py", line 232, in _init_items
+    spwd(self, **kw)
+  File "C:\Users\admin\OneDrive - Aidwise Private Ltd\Jorie-Pipeline\venv\Lib\site-packages\sqlalchemy\sql\base.py", line 1321, in _set_parent_with_dispatch
+    self._set_parent(parent, **kw)
+  File "C:\Users\admin\OneDrive - Aidwise Private Ltd\Jorie-Pipeline\venv\Lib\site-packages\sqlalchemy\sql\schema.py", line 2323, in _set_parent
+    raise exc.ArgumentError(
+sqlalchemy.exc.ArgumentError: Column must be constructed with a non-blank name or assign a non-blank .name before adding to a Table.
+2026-06-13 01:00:10 - [WARNING] - [MainProcess] - [MainThread] - cluster_data:cluster_data:run_clustering_analysis:393 - C:\Users\admin\OneDrive - Aidwise Private Ltd\Jorie-Pipeline\deliverables\clustering\scripts\cluster_data.py - Assign-new mode requested but saved model artifacts are missing. Falling back to retrain mode.
+2026-06-13 01:05:19 - [WARNING] - [MainProcess] - [MainThread] - cluster_data:cluster_data:run_clustering_analysis:393 - C:\Users\admin\OneDrive - Aidwise Private Ltd\Jorie-Pipeline\deliverables\clustering\scripts\cluster_data.py - Assign-new mode requested but saved model artifacts are missing. Falling back to retrain mode.

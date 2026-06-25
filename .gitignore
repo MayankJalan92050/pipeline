@@ -1,0 +1,19 @@
+# Environment files
+
+.venv
+venv
+# Python
+*.pyc
+*.ipynb
+__pycache__/
+
+# Data files
+**/*.xlsx
+!mapping/dependencies/*.xlsx
+**/*.csv
+!mapping/dependencies/*.csv
+
+# Archive folders
+sftp/archive
+
+data

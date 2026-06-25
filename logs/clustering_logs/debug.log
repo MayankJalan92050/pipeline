@@ -1,0 +1,923 @@
+2025-02-11 18:11:30 - [INFO] - [8580] - [MainProcess] - [9716] - [MainThread] - prepare_data:prepare_data:<module>:29 - Logging setup complete!
+2025-02-11 18:11:30 - [INFO] - [8580] - [MainProcess] - [9716] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:41 - Starting data preparation for clustering
+2025-02-11 18:13:44 - [INFO] - [10552] - [MainProcess] - [18960] - [MainThread] - prepare_data:prepare_data:<module>:29 - Logging setup complete!
+2025-02-11 18:13:44 - [INFO] - [10552] - [MainProcess] - [18960] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:41 - Starting data preparation for clustering
+2025-02-11 19:04:31 - [INFO] - [12008] - [MainProcess] - [19588] - [MainThread] - prepare_data:prepare_data:<module>:25 - Logging setup complete!
+2025-02-11 19:04:31 - [INFO] - [12008] - [MainProcess] - [19588] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:37 - Starting data preparation for clustering
+2025-02-11 19:04:31 - [INFO] - [12008] - [MainProcess] - [19588] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:41 - Loading staging data from PatientDiagnosis and PatientDemo tables
+2025-02-11 19:05:15 - [INFO] - [20340] - [MainProcess] - [7388] - [MainThread] - prepare_data:prepare_data:<module>:25 - Logging setup complete!
+2025-02-11 19:05:15 - [INFO] - [20340] - [MainProcess] - [7388] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:37 - Starting data preparation for clustering
+2025-02-11 19:05:15 - [INFO] - [20340] - [MainProcess] - [7388] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:41 - Loading staging data from PatientDiagnosis and PatientDemo tables
+2025-02-11 19:05:21 - [INFO] - [20340] - [MainProcess] - [7388] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:47 - Extracting conditions and patient data
+2025-02-11 19:05:43 - [INFO] - [19340] - [MainProcess] - [10172] - [MainThread] - prepare_data:prepare_data:<module>:25 - Logging setup complete!
+2025-02-11 19:05:43 - [INFO] - [19340] - [MainProcess] - [10172] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:37 - Starting data preparation for clustering
+2025-02-11 19:05:43 - [INFO] - [19340] - [MainProcess] - [10172] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:41 - Loading staging data from PatientDiagnosis and PatientDemo tables
+2025-02-11 19:05:48 - [INFO] - [19340] - [MainProcess] - [10172] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:47 - Extracting conditions and patient data
+2025-02-11 19:05:48 - [INFO] - [19340] - [MainProcess] - [10172] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:53 - Starting initial transformation of conditions data
+2025-02-11 19:05:48 - [INFO] - [19340] - [MainProcess] - [10172] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:57 - Cleaning and splitting condition values
+2025-02-11 19:05:49 - [INFO] - [19340] - [MainProcess] - [10172] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:63 - Cleaning up values and removing duplicates
+2025-02-11 19:05:49 - [INFO] - [19340] - [MainProcess] - [10172] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:71 - Removing null values
+2025-02-11 19:05:49 - [INFO] - [19340] - [MainProcess] - [10172] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:75 - Creating binary indicators
+2025-02-11 19:05:49 - [INFO] - [19340] - [MainProcess] - [10172] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:79 - Transforming data to wide format
+2025-02-11 19:05:50 - [INFO] - [19340] - [MainProcess] - [10172] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:89 - Performing final data formatting and merging
+2025-02-11 19:07:57 - [INFO] - [14084] - [MainProcess] - [15916] - [MainThread] - prepare_data:prepare_data:<module>:25 - Logging setup complete!
+2025-02-11 19:07:57 - [INFO] - [14084] - [MainProcess] - [15916] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:37 - Starting data preparation for clustering
+2025-02-11 19:07:57 - [INFO] - [14084] - [MainProcess] - [15916] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:41 - Loading staging data from PatientDiagnosis and PatientDemo tables
+2025-02-11 19:08:02 - [INFO] - [14084] - [MainProcess] - [15916] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:47 - Extracting conditions and patient data
+2025-02-11 19:08:02 - [INFO] - [14084] - [MainProcess] - [15916] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:53 - Starting initial transformation of conditions data
+2025-02-11 19:08:02 - [INFO] - [14084] - [MainProcess] - [15916] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:57 - Cleaning and splitting condition values
+2025-02-11 19:08:03 - [INFO] - [14084] - [MainProcess] - [15916] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:63 - Cleaning up values and removing duplicates
+2025-02-11 19:08:03 - [INFO] - [14084] - [MainProcess] - [15916] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:71 - Removing null values
+2025-02-11 19:08:03 - [INFO] - [14084] - [MainProcess] - [15916] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:75 - Creating binary indicators
+2025-02-11 19:08:03 - [INFO] - [14084] - [MainProcess] - [15916] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:79 - Transforming data to wide format
+2025-02-11 19:08:03 - [INFO] - [14084] - [MainProcess] - [15916] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:89 - Performing final data formatting and merging
+2025-02-11 19:08:03 - [INFO] - [14084] - [MainProcess] - [15916] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:102 - Successfully prepared clustering data with 6458 records
+2025-02-11 19:08:36 - [INFO] - [10328] - [MainProcess] - [18288] - [MainThread] - prepare_data:prepare_data:<module>:25 - Logging setup complete!
+2025-02-11 19:08:36 - [INFO] - [10328] - [MainProcess] - [18288] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:37 - Starting data preparation for clustering
+2025-02-11 19:08:36 - [INFO] - [10328] - [MainProcess] - [18288] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:41 - Loading staging data from PatientDiagnosis and PatientDemo tables
+2025-02-11 19:08:41 - [INFO] - [10328] - [MainProcess] - [18288] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:47 - Extracting conditions and patient data
+2025-02-11 19:08:41 - [INFO] - [10328] - [MainProcess] - [18288] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:53 - Starting initial transformation of conditions data
+2025-02-11 19:08:41 - [INFO] - [10328] - [MainProcess] - [18288] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:57 - Cleaning and splitting condition values
+2025-02-11 19:08:42 - [INFO] - [10328] - [MainProcess] - [18288] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:63 - Cleaning up values and removing duplicates
+2025-02-11 19:08:42 - [INFO] - [10328] - [MainProcess] - [18288] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:71 - Removing null values
+2025-02-11 19:08:42 - [INFO] - [10328] - [MainProcess] - [18288] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:75 - Creating binary indicators
+2025-02-11 19:08:42 - [INFO] - [10328] - [MainProcess] - [18288] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:79 - Transforming data to wide format
+2025-02-11 19:08:42 - [INFO] - [10328] - [MainProcess] - [18288] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:89 - Performing final data formatting and merging
+2025-02-11 19:09:29 - [INFO] - [10328] - [MainProcess] - [18288] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:100 - Debug mode enabled. Data saved to conditions_transformed.xlsx
+2025-02-11 19:09:29 - [INFO] - [10328] - [MainProcess] - [18288] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:102 - Successfully prepared clustering data with 6458 records
+2025-02-11 20:34:26 - [INFO] - [16656] - [MainProcess] - [16604] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-02-11 20:34:35 - [INFO] - [16656] - [MainProcess] - [16604] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-02-11 20:34:35 - [INFO] - [16656] - [MainProcess] - [16604] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:33 - Starting clustering pipeline
+2025-02-11 20:34:35 - [INFO] - [16656] - [MainProcess] - [16604] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:37 - Initializing data preparation
+2025-02-11 20:34:35 - [INFO] - [16656] - [MainProcess] - [16604] - [MainThread] - prepare_data:prepare_data:__init__:45 - Initializing ClusteringDataPreparation
+2025-02-11 20:34:35 - [INFO] - [16656] - [MainProcess] - [16604] - [MainThread] - prepare_data:prepare_data:__init__:54 - Successfully initialized database connections
+2025-02-11 20:34:35 - [INFO] - [16656] - [MainProcess] - [16604] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:41 - Loading source data from ODHSI
+2025-02-11 20:34:35 - [INFO] - [16656] - [MainProcess] - [16604] - [MainThread] - prepare_data:prepare_data:load_source_data:63 - Loading source data from ODHSI
+2025-02-11 20:34:35 - [INFO] - [16656] - [MainProcess] - [16604] - [MainThread] - prepare_data:prepare_data:load_source_data:65 - Loading ODHSI data from [condition_occurrence] and [person] tables
+2025-02-11 20:34:41 - [INFO] - [16656] - [MainProcess] - [16604] - [MainThread] - prepare_data:prepare_data:load_source_data:71 - Successfully loaded source data
+2025-02-11 20:34:41 - [INFO] - [16656] - [MainProcess] - [16604] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:44 - Transforming data for clustering
+2025-02-11 20:34:41 - [INFO] - [16656] - [MainProcess] - [16604] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:85 - Starting data preparation for clustering
+2025-02-11 20:34:41 - [INFO] - [16656] - [MainProcess] - [16604] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:89 - Extracting conditions and patient data
+2025-02-11 20:34:42 - [INFO] - [16656] - [MainProcess] - [16604] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:93 - Starting initial transformation of conditions data
+2025-02-11 20:34:42 - [INFO] - [16656] - [MainProcess] - [16604] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:97 - Cleaning and splitting condition values
+2025-02-11 20:34:43 - [INFO] - [16656] - [MainProcess] - [16604] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:103 - Cleaning up values and removing duplicates
+2025-02-11 20:34:43 - [INFO] - [16656] - [MainProcess] - [16604] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:111 - Removing null values
+2025-02-11 20:34:43 - [INFO] - [16656] - [MainProcess] - [16604] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:115 - Creating binary indicators
+2025-02-11 20:34:43 - [INFO] - [16656] - [MainProcess] - [16604] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:119 - Transforming data to wide format
+2025-02-11 20:34:43 - [INFO] - [16656] - [MainProcess] - [16604] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:129 - Performing final data formatting and merging
+2025-02-11 20:34:43 - [INFO] - [16656] - [MainProcess] - [16604] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:145 - Successfully prepared clustering data with 6458 records
+2025-02-11 20:34:43 - [INFO] - [16656] - [MainProcess] - [16604] - [MainThread] - prepare_data:prepare_data:save_transformed_data:156 - Saving transformed data to clustering database
+2025-02-11 20:41:14 - [INFO] - [9960] - [MainProcess] - [11376] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-02-11 20:41:15 - [INFO] - [9960] - [MainProcess] - [11376] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-02-11 20:41:15 - [INFO] - [9960] - [MainProcess] - [11376] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:33 - Starting clustering pipeline
+2025-02-11 20:41:15 - [INFO] - [9960] - [MainProcess] - [11376] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:37 - Initializing data preparation
+2025-02-11 20:41:15 - [INFO] - [9960] - [MainProcess] - [11376] - [MainThread] - prepare_data:prepare_data:__init__:45 - Initializing ClusteringDataPreparation
+2025-02-11 20:41:15 - [INFO] - [9960] - [MainProcess] - [11376] - [MainThread] - prepare_data:prepare_data:__init__:54 - Successfully initialized database connections
+2025-02-11 20:41:15 - [INFO] - [9960] - [MainProcess] - [11376] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:41 - Loading source data from ODHSI
+2025-02-11 20:41:15 - [INFO] - [9960] - [MainProcess] - [11376] - [MainThread] - prepare_data:prepare_data:load_source_data:63 - Loading source data from ODHSI
+2025-02-11 20:41:15 - [INFO] - [9960] - [MainProcess] - [11376] - [MainThread] - prepare_data:prepare_data:load_source_data:65 - Loading ODHSI data from [condition_occurrence] and [person] tables
+2025-02-11 20:41:20 - [INFO] - [9960] - [MainProcess] - [11376] - [MainThread] - prepare_data:prepare_data:load_source_data:71 - Successfully loaded source data
+2025-02-11 20:41:20 - [INFO] - [9960] - [MainProcess] - [11376] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:44 - Transforming data for clustering
+2025-02-11 20:41:20 - [INFO] - [9960] - [MainProcess] - [11376] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:85 - Starting data preparation for clustering
+2025-02-11 20:41:20 - [INFO] - [9960] - [MainProcess] - [11376] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:89 - Extracting conditions and patient data
+2025-02-11 20:41:21 - [INFO] - [9960] - [MainProcess] - [11376] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:93 - Starting initial transformation of conditions data
+2025-02-11 20:41:21 - [INFO] - [9960] - [MainProcess] - [11376] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:97 - Cleaning and splitting condition values
+2025-02-11 20:41:22 - [INFO] - [9960] - [MainProcess] - [11376] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:103 - Cleaning up values and removing duplicates
+2025-02-11 20:41:22 - [INFO] - [9960] - [MainProcess] - [11376] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:111 - Removing null values
+2025-02-11 20:41:22 - [INFO] - [9960] - [MainProcess] - [11376] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:115 - Creating binary indicators
+2025-02-11 20:41:22 - [INFO] - [9960] - [MainProcess] - [11376] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:119 - Transforming data to wide format
+2025-02-11 20:41:22 - [INFO] - [9960] - [MainProcess] - [11376] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:129 - Performing final data formatting and merging
+2025-02-11 20:41:22 - [INFO] - [9960] - [MainProcess] - [11376] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:145 - Successfully prepared clustering data with 6458 records
+2025-02-11 20:41:22 - [INFO] - [9960] - [MainProcess] - [11376] - [MainThread] - prepare_data:prepare_data:save_transformed_data:156 - Saving transformed data to clustering database
+2025-02-11 20:41:36 - [INFO] - [9960] - [MainProcess] - [11376] - [MainThread] - prepare_data:prepare_data:save_transformed_data:165 - Successfully saved 6458 records to clustering database
+2025-02-11 20:41:36 - [INFO] - [9960] - [MainProcess] - [11376] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:49 - Starting clustering analysis
+2025-02-11 20:41:36 - [INFO] - [9960] - [MainProcess] - [11376] - [MainThread] - cluster_data:cluster_data:__init__:47 - Initializing DataClustering
+2025-02-11 20:41:36 - [INFO] - [9960] - [MainProcess] - [11376] - [MainThread] - cluster_data:cluster_data:__init__:55 - Successfully initialized clustering setup
+2025-02-11 20:41:36 - [INFO] - [9960] - [MainProcess] - [11376] - [MainThread] - cluster_data:cluster_data:run_clustering_analysis:155 - Starting clustering analysis
+2025-02-11 20:41:36 - [INFO] - [9960] - [MainProcess] - [11376] - [MainThread] - cluster_data:cluster_data:find_optimal_k:67 - Finding optimal k in range (2, 11)
+2025-02-11 20:43:25 - [INFO] - [9960] - [MainProcess] - [11376] - [MainThread] - cluster_data:cluster_data:find_optimal_k:89 - Successfully generated and saved elbow curve
+2025-02-11 20:43:25 - [INFO] - [9960] - [MainProcess] - [11376] - [MainThread] - cluster_data:cluster_data:perform_clustering:103 - Performing clustering with k=5
+2025-02-11 20:44:38 - [INFO] - [9960] - [MainProcess] - [11376] - [MainThread] - cluster_data:cluster_data:perform_clustering:118 - Successfully performed clustering analysis
+2025-02-11 20:44:39 - [INFO] - [9960] - [MainProcess] - [11376] - [MainThread] - cluster_data:cluster_data:save_results:131 - Saving clustering results
+2025-02-11 20:58:56 - [INFO] - [7336] - [MainProcess] - [2920] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-02-11 20:58:57 - [INFO] - [7336] - [MainProcess] - [2920] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-02-11 20:58:57 - [INFO] - [7336] - [MainProcess] - [2920] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:33 - Starting clustering pipeline
+2025-02-11 20:58:57 - [INFO] - [7336] - [MainProcess] - [2920] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:37 - Initializing data preparation
+2025-02-11 20:58:57 - [INFO] - [7336] - [MainProcess] - [2920] - [MainThread] - prepare_data:prepare_data:__init__:45 - Initializing ClusteringDataPreparation
+2025-02-11 20:58:58 - [INFO] - [7336] - [MainProcess] - [2920] - [MainThread] - prepare_data:prepare_data:__init__:54 - Successfully initialized database connections
+2025-02-11 20:58:58 - [INFO] - [7336] - [MainProcess] - [2920] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:41 - Loading source data from ODHSI
+2025-02-11 20:58:58 - [INFO] - [7336] - [MainProcess] - [2920] - [MainThread] - prepare_data:prepare_data:load_source_data:63 - Loading source data from ODHSI
+2025-02-11 20:58:58 - [INFO] - [7336] - [MainProcess] - [2920] - [MainThread] - prepare_data:prepare_data:load_source_data:65 - Loading ODHSI data from [condition_occurrence] and [person] tables
+2025-02-11 20:59:04 - [INFO] - [7336] - [MainProcess] - [2920] - [MainThread] - prepare_data:prepare_data:load_source_data:71 - Successfully loaded source data
+2025-02-11 20:59:04 - [INFO] - [7336] - [MainProcess] - [2920] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:44 - Transforming data for clustering
+2025-02-11 20:59:04 - [INFO] - [7336] - [MainProcess] - [2920] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:85 - Starting data preparation for clustering
+2025-02-11 20:59:04 - [INFO] - [7336] - [MainProcess] - [2920] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:89 - Extracting conditions and patient data
+2025-02-11 20:59:04 - [INFO] - [7336] - [MainProcess] - [2920] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:93 - Starting initial transformation of conditions data
+2025-02-11 20:59:04 - [INFO] - [7336] - [MainProcess] - [2920] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:97 - Cleaning and splitting condition values
+2025-02-11 20:59:05 - [INFO] - [7336] - [MainProcess] - [2920] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:103 - Cleaning up values and removing duplicates
+2025-02-11 20:59:06 - [INFO] - [7336] - [MainProcess] - [2920] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:111 - Removing null values
+2025-02-11 20:59:06 - [INFO] - [7336] - [MainProcess] - [2920] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:115 - Creating binary indicators
+2025-02-11 20:59:06 - [INFO] - [7336] - [MainProcess] - [2920] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:119 - Transforming data to wide format
+2025-02-11 20:59:06 - [INFO] - [7336] - [MainProcess] - [2920] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:129 - Performing final data formatting and merging
+2025-02-11 20:59:06 - [INFO] - [7336] - [MainProcess] - [2920] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:145 - Successfully prepared clustering data with 6458 records
+2025-02-11 20:59:06 - [INFO] - [7336] - [MainProcess] - [2920] - [MainThread] - prepare_data:prepare_data:save_transformed_data:156 - Saving transformed data to clustering database
+2025-02-11 20:59:19 - [INFO] - [7336] - [MainProcess] - [2920] - [MainThread] - prepare_data:prepare_data:save_transformed_data:165 - Successfully saved 6458 records to clustering database
+2025-02-11 20:59:19 - [INFO] - [7336] - [MainProcess] - [2920] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:49 - Starting clustering analysis
+2025-02-11 20:59:19 - [INFO] - [7336] - [MainProcess] - [2920] - [MainThread] - cluster_data:cluster_data:__init__:49 - Initializing DataClustering
+2025-02-11 20:59:19 - [INFO] - [7336] - [MainProcess] - [2920] - [MainThread] - cluster_data:cluster_data:__init__:57 - Successfully initialized clustering setup
+2025-02-11 20:59:19 - [INFO] - [7336] - [MainProcess] - [2920] - [MainThread] - cluster_data:cluster_data:run_clustering_analysis:160 - Starting clustering analysis
+2025-02-11 20:59:19 - [INFO] - [7336] - [MainProcess] - [2920] - [MainThread] - cluster_data:cluster_data:find_optimal_k:69 - Finding optimal k in range (2, 11)
+2025-02-11 21:01:20 - [INFO] - [7336] - [MainProcess] - [2920] - [MainThread] - cluster_data:cluster_data:find_optimal_k:91 - Successfully generated and saved elbow curve
+2025-02-11 21:01:20 - [INFO] - [7336] - [MainProcess] - [2920] - [MainThread] - cluster_data:cluster_data:perform_clustering:105 - Performing clustering with k=5
+2025-02-11 21:02:00 - [INFO] - [7336] - [MainProcess] - [2920] - [MainThread] - cluster_data:cluster_data:perform_clustering:120 - Successfully performed clustering analysis
+2025-02-11 21:02:00 - [INFO] - [7336] - [MainProcess] - [2920] - [MainThread] - cluster_data:cluster_data:save_results:133 - Saving clustering results
+2025-02-11 21:03:03 - [INFO] - [7336] - [MainProcess] - [2920] - [MainThread] - cluster_data:cluster_data:save_results:150 - Debug mode: saved results to clustering/cluster_analysis.xlsx
+2025-02-11 21:03:03 - [INFO] - [7336] - [MainProcess] - [2920] - [MainThread] - cluster_data:cluster_data:save_results:152 - Successfully saved clustering results
+2025-02-11 21:03:03 - [INFO] - [7336] - [MainProcess] - [2920] - [MainThread] - cluster_data:cluster_data:run_clustering_analysis:166 - Completed clustering analysis
+2025-02-11 21:03:03 - [INFO] - [7336] - [MainProcess] - [2920] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:53 - Clustering pipeline completed successfully
+2025-02-11 22:12:54 - [INFO] - [2544] - [MainProcess] - [19144] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-02-11 22:13:00 - [INFO] - [2544] - [MainProcess] - [19144] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-02-11 22:13:00 - [INFO] - [2544] - [MainProcess] - [19144] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:33 - Starting clustering pipeline
+2025-02-11 22:13:00 - [INFO] - [2544] - [MainProcess] - [19144] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:37 - Initializing data preparation
+2025-02-11 22:13:00 - [INFO] - [2544] - [MainProcess] - [19144] - [MainThread] - prepare_data:prepare_data:__init__:45 - Initializing ClusteringDataPreparation
+2025-02-11 22:13:00 - [INFO] - [2544] - [MainProcess] - [19144] - [MainThread] - prepare_data:prepare_data:__init__:54 - Successfully initialized database connections
+2025-02-11 22:13:00 - [INFO] - [2544] - [MainProcess] - [19144] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:41 - Loading source data from ODHSI
+2025-02-11 22:13:00 - [INFO] - [2544] - [MainProcess] - [19144] - [MainThread] - prepare_data:prepare_data:load_source_data:63 - Loading source data from ODHSI
+2025-02-11 22:13:00 - [INFO] - [2544] - [MainProcess] - [19144] - [MainThread] - prepare_data:prepare_data:load_source_data:65 - Loading ODHSI data from [condition_occurrence] and [person] tables
+2025-02-11 22:13:06 - [INFO] - [2544] - [MainProcess] - [19144] - [MainThread] - prepare_data:prepare_data:load_source_data:71 - Successfully loaded source data
+2025-02-11 22:13:06 - [INFO] - [2544] - [MainProcess] - [19144] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:44 - Transforming data for clustering
+2025-02-11 22:13:06 - [INFO] - [2544] - [MainProcess] - [19144] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:85 - Starting data preparation for clustering
+2025-02-11 22:13:06 - [INFO] - [2544] - [MainProcess] - [19144] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:89 - Extracting conditions and patient data
+2025-02-11 22:13:06 - [INFO] - [2544] - [MainProcess] - [19144] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:93 - Starting initial transformation of conditions data
+2025-02-11 22:13:06 - [INFO] - [2544] - [MainProcess] - [19144] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:97 - Cleaning and splitting condition values
+2025-02-11 22:13:07 - [INFO] - [2544] - [MainProcess] - [19144] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:103 - Cleaning up values and removing duplicates
+2025-02-11 22:13:07 - [INFO] - [2544] - [MainProcess] - [19144] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:111 - Removing null values
+2025-02-11 22:13:07 - [INFO] - [2544] - [MainProcess] - [19144] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:115 - Creating binary indicators
+2025-02-11 22:13:07 - [INFO] - [2544] - [MainProcess] - [19144] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:119 - Transforming data to wide format
+2025-02-11 22:13:07 - [INFO] - [2544] - [MainProcess] - [19144] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:129 - Performing final data formatting and merging
+2025-02-11 22:13:07 - [INFO] - [2544] - [MainProcess] - [19144] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:145 - Successfully prepared clustering data with 6458 records
+2025-02-11 22:13:07 - [INFO] - [2544] - [MainProcess] - [19144] - [MainThread] - prepare_data:prepare_data:save_transformed_data:156 - Saving transformed data to clustering database
+2025-02-11 22:13:18 - [INFO] - [2544] - [MainProcess] - [19144] - [MainThread] - prepare_data:prepare_data:save_transformed_data:165 - Successfully saved 6458 records to clustering database
+2025-02-11 22:13:18 - [INFO] - [2544] - [MainProcess] - [19144] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:49 - Starting clustering analysis
+2025-02-11 22:13:18 - [INFO] - [2544] - [MainProcess] - [19144] - [MainThread] - cluster_data:cluster_data:__init__:49 - Initializing DataClustering
+2025-02-11 22:13:18 - [INFO] - [2544] - [MainProcess] - [19144] - [MainThread] - cluster_data:cluster_data:__init__:57 - Successfully initialized clustering setup
+2025-02-11 22:13:18 - [INFO] - [2544] - [MainProcess] - [19144] - [MainThread] - cluster_data:cluster_data:run_clustering_analysis:164 - Starting clustering analysis
+2025-02-11 22:13:18 - [INFO] - [2544] - [MainProcess] - [19144] - [MainThread] - cluster_data:cluster_data:find_optimal_k:69 - Finding optimal k in range (2, 11)
+2025-02-11 22:14:34 - [INFO] - [2544] - [MainProcess] - [19144] - [MainThread] - cluster_data:cluster_data:find_optimal_k:91 - Successfully generated and saved elbow curve
+2025-02-11 22:14:34 - [INFO] - [2544] - [MainProcess] - [19144] - [MainThread] - cluster_data:cluster_data:perform_clustering:105 - Performing clustering with k=5
+2025-02-11 22:15:12 - [INFO] - [2544] - [MainProcess] - [19144] - [MainThread] - cluster_data:cluster_data:perform_clustering:120 - Successfully performed clustering analysis
+2025-02-11 22:15:12 - [INFO] - [2544] - [MainProcess] - [19144] - [MainThread] - cluster_data:cluster_data:save_results:133 - Saving clustering results
+2025-02-11 22:15:12 - [INFO] - [2544] - [MainProcess] - [19144] - [MainThread] - cluster_data:cluster_data:save_results:135 - Saving clustering Data to [clustering_data] table
+2025-02-11 22:15:22 - [INFO] - [2544] - [MainProcess] - [19144] - [MainThread] - cluster_data:cluster_data:save_results:142 - Saving clustering Results to [clustering_results] table
+2025-02-11 22:15:22 - [INFO] - [2544] - [MainProcess] - [19144] - [MainThread] - cluster_data:cluster_data:save_results:149 - Debug mode: Saving results to Excel
+2025-02-11 22:16:08 - [INFO] - [2544] - [MainProcess] - [19144] - [MainThread] - cluster_data:cluster_data:save_results:154 - Debug mode: saved results to cluster_analysis.xlsx
+2025-02-11 22:16:08 - [INFO] - [2544] - [MainProcess] - [19144] - [MainThread] - cluster_data:cluster_data:save_results:156 - Successfully saved clustering results
+2025-02-11 22:16:08 - [INFO] - [2544] - [MainProcess] - [19144] - [MainThread] - cluster_data:cluster_data:run_clustering_analysis:170 - Completed clustering analysis
+2025-02-11 22:16:08 - [INFO] - [2544] - [MainProcess] - [19144] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:53 - Clustering pipeline completed successfully
+2025-02-24 15:16:30 - [INFO] - [24968] - [MainProcess] - [9860] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-02-24 15:16:36 - [INFO] - [24968] - [MainProcess] - [9860] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-02-24 15:16:36 - [INFO] - [24968] - [MainProcess] - [9860] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:33 - Starting clustering pipeline
+2025-02-24 15:16:36 - [INFO] - [24968] - [MainProcess] - [9860] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:37 - Initializing data preparation
+2025-02-24 15:16:36 - [INFO] - [24968] - [MainProcess] - [9860] - [MainThread] - prepare_data:prepare_data:__init__:45 - Initializing ClusteringDataPreparation
+2025-02-24 15:16:36 - [INFO] - [24968] - [MainProcess] - [9860] - [MainThread] - prepare_data:prepare_data:__init__:55 - Successfully initialized database connections
+2025-02-24 15:16:36 - [INFO] - [24968] - [MainProcess] - [9860] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:41 - Loading source data from ODHSI
+2025-02-24 15:16:36 - [INFO] - [24968] - [MainProcess] - [9860] - [MainThread] - prepare_data:prepare_data:load_source_data:64 - Loading source data from ODHSI
+2025-02-24 15:16:36 - [INFO] - [24968] - [MainProcess] - [9860] - [MainThread] - prepare_data:prepare_data:load_source_data:66 - Loading ODHSI data from [condition_occurrence] and [person] tables
+2025-02-24 15:16:39 - [INFO] - [24968] - [MainProcess] - [9860] - [MainThread] - prepare_data:prepare_data:load_source_data:72 - Successfully loaded source data
+2025-02-24 15:16:39 - [INFO] - [24968] - [MainProcess] - [9860] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:44 - Transforming data for clustering
+2025-02-24 15:16:39 - [INFO] - [24968] - [MainProcess] - [9860] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:86 - Starting data preparation for clustering
+2025-02-24 15:16:39 - [INFO] - [24968] - [MainProcess] - [9860] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:90 - Extracting conditions and patient data
+2025-02-24 15:16:39 - [INFO] - [24968] - [MainProcess] - [9860] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:94 - Starting initial transformation of conditions data
+2025-02-24 15:16:39 - [INFO] - [24968] - [MainProcess] - [9860] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:98 - Cleaning and splitting condition values
+2025-02-24 15:16:39 - [INFO] - [24968] - [MainProcess] - [9860] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:104 - Cleaning up values and removing duplicates
+2025-02-24 15:16:39 - [INFO] - [24968] - [MainProcess] - [9860] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:112 - Removing null values
+2025-02-24 15:16:39 - [INFO] - [24968] - [MainProcess] - [9860] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:116 - Creating binary indicators
+2025-02-24 15:16:39 - [INFO] - [24968] - [MainProcess] - [9860] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:120 - Transforming data to wide format
+2025-02-24 15:16:39 - [INFO] - [24968] - [MainProcess] - [9860] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:130 - Performing final data formatting and merging
+2025-02-24 15:16:39 - [INFO] - [24968] - [MainProcess] - [9860] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:146 - Successfully prepared clustering data with 9456 records
+2025-02-24 15:16:39 - [INFO] - [24968] - [MainProcess] - [9860] - [MainThread] - prepare_data:prepare_data:save_transformed_data:157 - Saving transformed data to clustering database
+2025-02-24 15:16:55 - [INFO] - [24968] - [MainProcess] - [9860] - [MainThread] - prepare_data:prepare_data:save_transformed_data:166 - Successfully saved 9456 records to clustering database
+2025-02-24 15:16:55 - [INFO] - [24968] - [MainProcess] - [9860] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:49 - Starting clustering analysis
+2025-02-24 15:16:55 - [INFO] - [24968] - [MainProcess] - [9860] - [MainThread] - cluster_data:cluster_data:__init__:49 - Initializing DataClustering
+2025-02-24 15:16:55 - [INFO] - [24968] - [MainProcess] - [9860] - [MainThread] - cluster_data:cluster_data:__init__:57 - Successfully initialized clustering setup
+2025-02-24 15:16:55 - [INFO] - [24968] - [MainProcess] - [9860] - [MainThread] - cluster_data:cluster_data:run_clustering_analysis:164 - Starting clustering analysis
+2025-02-24 15:16:55 - [INFO] - [24968] - [MainProcess] - [9860] - [MainThread] - cluster_data:cluster_data:find_optimal_k:69 - Finding optimal k in range (2, 11)
+2025-02-24 15:18:52 - [INFO] - [24968] - [MainProcess] - [9860] - [MainThread] - cluster_data:cluster_data:find_optimal_k:91 - Successfully generated and saved elbow curve
+2025-02-24 15:18:52 - [INFO] - [24968] - [MainProcess] - [9860] - [MainThread] - cluster_data:cluster_data:perform_clustering:105 - Performing clustering with k=5
+2025-02-24 15:19:43 - [INFO] - [24968] - [MainProcess] - [9860] - [MainThread] - cluster_data:cluster_data:perform_clustering:120 - Successfully performed clustering analysis
+2025-02-24 15:19:43 - [INFO] - [24968] - [MainProcess] - [9860] - [MainThread] - cluster_data:cluster_data:save_results:133 - Saving clustering results
+2025-02-24 15:19:43 - [INFO] - [24968] - [MainProcess] - [9860] - [MainThread] - cluster_data:cluster_data:save_results:135 - Saving clustering Data to [clustering_data] table
+2025-02-24 15:19:57 - [INFO] - [24968] - [MainProcess] - [9860] - [MainThread] - cluster_data:cluster_data:save_results:142 - Saving clustering Results to [clustering_results] table
+2025-02-24 15:19:57 - [INFO] - [24968] - [MainProcess] - [9860] - [MainThread] - cluster_data:cluster_data:save_results:149 - Debug mode: Saving results to Excel
+2025-02-24 15:21:07 - [INFO] - [24968] - [MainProcess] - [9860] - [MainThread] - cluster_data:cluster_data:save_results:154 - Debug mode: saved results to cluster_analysis.xlsx
+2025-02-24 15:21:07 - [INFO] - [24968] - [MainProcess] - [9860] - [MainThread] - cluster_data:cluster_data:save_results:156 - Successfully saved clustering results
+2025-02-24 15:21:07 - [INFO] - [24968] - [MainProcess] - [9860] - [MainThread] - cluster_data:cluster_data:run_clustering_analysis:170 - Completed clustering analysis
+2025-02-24 15:21:07 - [INFO] - [24968] - [MainProcess] - [9860] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:53 - Clustering pipeline completed successfully
+2025-03-10 16:56:04 - [INFO] - [19752] - [MainProcess] - [26168] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-10 16:56:05 - [INFO] - [19752] - [MainProcess] - [26168] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-11 20:43:48 - [INFO] - [15868] - [MainProcess] - [23272] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-11 20:43:49 - [INFO] - [15868] - [MainProcess] - [23272] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-11 20:44:33 - [INFO] - [30388] - [MainProcess] - [13760] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-11 20:44:33 - [INFO] - [30388] - [MainProcess] - [13760] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-11 20:48:37 - [INFO] - [17888] - [MainProcess] - [19232] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-11 20:48:38 - [INFO] - [17888] - [MainProcess] - [19232] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-12 16:48:25 - [INFO] - [30092] - [MainProcess] - [26204] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-12 16:48:26 - [INFO] - [30092] - [MainProcess] - [26204] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-12 16:49:25 - [INFO] - [14320] - [MainProcess] - [3708] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-12 16:49:25 - [INFO] - [14320] - [MainProcess] - [3708] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-12 16:55:58 - [INFO] - [24416] - [MainProcess] - [32596] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-12 16:55:59 - [INFO] - [24416] - [MainProcess] - [32596] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-12 18:04:13 - [INFO] - [7324] - [MainProcess] - [33008] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-12 18:04:13 - [INFO] - [7324] - [MainProcess] - [33008] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-12 18:09:25 - [INFO] - [9744] - [MainProcess] - [29064] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-12 18:09:26 - [INFO] - [9744] - [MainProcess] - [29064] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-12 18:09:46 - [INFO] - [23916] - [MainProcess] - [8296] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-12 18:09:47 - [INFO] - [23916] - [MainProcess] - [8296] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-12 18:10:56 - [INFO] - [31276] - [MainProcess] - [32596] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-12 18:10:56 - [INFO] - [31276] - [MainProcess] - [32596] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-12 18:11:27 - [INFO] - [10948] - [MainProcess] - [9788] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-12 18:11:28 - [INFO] - [10948] - [MainProcess] - [9788] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-12 18:14:16 - [INFO] - [6252] - [MainProcess] - [20860] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-12 18:14:16 - [INFO] - [6252] - [MainProcess] - [20860] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-12 18:17:07 - [INFO] - [9548] - [MainProcess] - [14148] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-12 18:17:07 - [INFO] - [9548] - [MainProcess] - [14148] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-12 18:18:47 - [INFO] - [31580] - [MainProcess] - [23928] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-12 18:18:47 - [INFO] - [31580] - [MainProcess] - [23928] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-12 18:22:51 - [INFO] - [1232] - [MainProcess] - [32672] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-12 18:22:51 - [INFO] - [1232] - [MainProcess] - [32672] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-13 14:47:52 - [INFO] - [28904] - [MainProcess] - [27740] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-13 14:47:53 - [INFO] - [28904] - [MainProcess] - [27740] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-13 14:55:18 - [INFO] - [5388] - [MainProcess] - [30432] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-13 14:55:19 - [INFO] - [5388] - [MainProcess] - [30432] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-13 14:59:09 - [INFO] - [23064] - [MainProcess] - [23300] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-13 14:59:09 - [INFO] - [23064] - [MainProcess] - [23300] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-13 15:10:03 - [INFO] - [14664] - [MainProcess] - [32228] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-13 15:10:03 - [INFO] - [14664] - [MainProcess] - [32228] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-13 15:30:32 - [INFO] - [20520] - [MainProcess] - [13700] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-13 15:30:33 - [INFO] - [20520] - [MainProcess] - [13700] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-13 15:39:22 - [INFO] - [29200] - [MainProcess] - [25484] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-13 15:39:23 - [INFO] - [29200] - [MainProcess] - [25484] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-13 16:33:48 - [INFO] - [33236] - [MainProcess] - [32344] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-13 16:33:48 - [INFO] - [33236] - [MainProcess] - [32344] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-13 18:32:23 - [INFO] - [22048] - [MainProcess] - [11652] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-13 18:32:24 - [INFO] - [22048] - [MainProcess] - [11652] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-13 18:35:44 - [INFO] - [27756] - [MainProcess] - [17092] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-13 18:35:45 - [INFO] - [27756] - [MainProcess] - [17092] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-17 13:28:51 - [INFO] - [14520] - [MainProcess] - [6500] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-17 13:28:59 - [INFO] - [14520] - [MainProcess] - [6500] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-17 13:42:08 - [INFO] - [12900] - [MainProcess] - [15616] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-17 13:42:09 - [INFO] - [12900] - [MainProcess] - [15616] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-17 13:59:47 - [INFO] - [17332] - [MainProcess] - [15808] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-17 13:59:47 - [INFO] - [17332] - [MainProcess] - [15808] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-17 14:40:33 - [INFO] - [7932] - [MainProcess] - [5796] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-17 14:40:34 - [INFO] - [7932] - [MainProcess] - [5796] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-17 14:51:08 - [INFO] - [9704] - [MainProcess] - [16060] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-17 14:51:08 - [INFO] - [9704] - [MainProcess] - [16060] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-17 15:11:28 - [INFO] - [5592] - [MainProcess] - [16028] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-17 15:11:29 - [INFO] - [5592] - [MainProcess] - [16028] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-17 15:13:53 - [INFO] - [14500] - [MainProcess] - [5536] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-17 15:13:53 - [INFO] - [14500] - [MainProcess] - [5536] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-17 15:24:06 - [INFO] - [10664] - [MainProcess] - [16872] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-17 15:24:07 - [INFO] - [10664] - [MainProcess] - [16872] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-17 15:31:31 - [INFO] - [7980] - [MainProcess] - [15356] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-17 15:31:31 - [INFO] - [7980] - [MainProcess] - [15356] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-17 15:35:25 - [INFO] - [13436] - [MainProcess] - [6580] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-17 15:35:26 - [INFO] - [13436] - [MainProcess] - [6580] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-17 15:38:21 - [INFO] - [1792] - [MainProcess] - [13080] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-17 15:38:22 - [INFO] - [1792] - [MainProcess] - [13080] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-17 15:51:04 - [INFO] - [6388] - [MainProcess] - [12224] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-17 15:51:05 - [INFO] - [6388] - [MainProcess] - [12224] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-17 15:55:46 - [INFO] - [14820] - [MainProcess] - [10740] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-17 15:55:47 - [INFO] - [14820] - [MainProcess] - [10740] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-17 15:59:35 - [INFO] - [6564] - [MainProcess] - [8772] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-17 15:59:36 - [INFO] - [6564] - [MainProcess] - [8772] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-17 16:04:30 - [INFO] - [15564] - [MainProcess] - [17024] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-17 16:04:31 - [INFO] - [15564] - [MainProcess] - [17024] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-17 16:18:12 - [INFO] - [12164] - [MainProcess] - [9644] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-17 16:18:13 - [INFO] - [12164] - [MainProcess] - [9644] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-17 16:23:30 - [INFO] - [8248] - [MainProcess] - [584] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-17 16:23:31 - [INFO] - [8248] - [MainProcess] - [584] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-17 16:25:56 - [INFO] - [11592] - [MainProcess] - [13380] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-17 16:25:57 - [INFO] - [11592] - [MainProcess] - [13380] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-17 16:31:24 - [INFO] - [11360] - [MainProcess] - [1452] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-17 16:31:25 - [INFO] - [11360] - [MainProcess] - [1452] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-17 16:37:51 - [INFO] - [10700] - [MainProcess] - [6236] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-17 16:37:52 - [INFO] - [10700] - [MainProcess] - [6236] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-17 16:42:09 - [INFO] - [8300] - [MainProcess] - [14084] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-17 16:42:10 - [INFO] - [8300] - [MainProcess] - [14084] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-17 16:43:00 - [INFO] - [14484] - [MainProcess] - [528] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-17 16:43:00 - [INFO] - [14484] - [MainProcess] - [528] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-17 16:46:35 - [INFO] - [9576] - [MainProcess] - [4748] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-17 16:46:36 - [INFO] - [9576] - [MainProcess] - [4748] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-17 16:53:07 - [INFO] - [11972] - [MainProcess] - [17020] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-17 16:53:08 - [INFO] - [11972] - [MainProcess] - [17020] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-17 16:55:26 - [INFO] - [4252] - [MainProcess] - [8512] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-17 16:55:27 - [INFO] - [4252] - [MainProcess] - [8512] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-17 16:59:26 - [INFO] - [15520] - [MainProcess] - [5332] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-17 16:59:27 - [INFO] - [15520] - [MainProcess] - [5332] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-17 17:01:17 - [INFO] - [15496] - [MainProcess] - [17020] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-17 17:01:17 - [INFO] - [15496] - [MainProcess] - [17020] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-17 17:07:25 - [INFO] - [4584] - [MainProcess] - [5028] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-17 17:07:25 - [INFO] - [4584] - [MainProcess] - [5028] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-17 17:11:20 - [INFO] - [13712] - [MainProcess] - [6480] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-17 17:11:21 - [INFO] - [13712] - [MainProcess] - [6480] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-17 17:23:39 - [INFO] - [16828] - [MainProcess] - [14240] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-17 17:23:39 - [INFO] - [16828] - [MainProcess] - [14240] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-17 17:32:36 - [INFO] - [16988] - [MainProcess] - [4060] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-17 17:32:36 - [INFO] - [16988] - [MainProcess] - [4060] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-17 17:35:43 - [INFO] - [7536] - [MainProcess] - [5664] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-17 17:35:43 - [INFO] - [7536] - [MainProcess] - [5664] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-17 17:40:50 - [INFO] - [3696] - [MainProcess] - [14928] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-17 17:40:51 - [INFO] - [3696] - [MainProcess] - [14928] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-17 18:43:30 - [INFO] - [11876] - [MainProcess] - [400] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-17 18:43:31 - [INFO] - [11876] - [MainProcess] - [400] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-17 19:01:51 - [INFO] - [2692] - [MainProcess] - [14124] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-17 19:01:51 - [INFO] - [2692] - [MainProcess] - [14124] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-17 19:15:35 - [INFO] - [15636] - [MainProcess] - [12804] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-17 19:15:35 - [INFO] - [15636] - [MainProcess] - [12804] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-17 19:27:48 - [INFO] - [7944] - [MainProcess] - [14404] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-17 19:27:48 - [INFO] - [7944] - [MainProcess] - [14404] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-17 19:31:20 - [INFO] - [8360] - [MainProcess] - [2568] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-17 19:31:21 - [INFO] - [8360] - [MainProcess] - [2568] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-03-17 19:35:33 - [INFO] - [14744] - [MainProcess] - [3204] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-03-17 19:35:33 - [INFO] - [14744] - [MainProcess] - [3204] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-12-02 12:49:00 - [INFO] - [16744] - [MainProcess] - [21544] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-12-02 12:49:02 - [INFO] - [16744] - [MainProcess] - [21544] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-12-02 13:11:17 - [INFO] - [10584] - [MainProcess] - [15336] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-12-02 13:11:18 - [INFO] - [10584] - [MainProcess] - [15336] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-12-02 13:28:22 - [INFO] - [10584] - [MainProcess] - [15336] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:33 - Starting clustering pipeline
+2025-12-02 13:28:22 - [INFO] - [10584] - [MainProcess] - [15336] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:37 - Initializing data preparation
+2025-12-02 13:28:22 - [INFO] - [10584] - [MainProcess] - [15336] - [MainThread] - prepare_data:prepare_data:__init__:45 - Initializing ClusteringDataPreparation
+2025-12-02 13:28:22 - [INFO] - [10584] - [MainProcess] - [15336] - [MainThread] - prepare_data:prepare_data:__init__:56 - Successfully initialized database connections
+2025-12-02 13:28:22 - [INFO] - [10584] - [MainProcess] - [15336] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:41 - Loading source data from ODHSI
+2025-12-02 13:28:22 - [INFO] - [10584] - [MainProcess] - [15336] - [MainThread] - prepare_data:prepare_data:load_source_data:65 - Loading source data from ODHSI
+2025-12-02 13:28:22 - [INFO] - [10584] - [MainProcess] - [15336] - [MainThread] - prepare_data:prepare_data:load_source_data:67 - Loading ODHSI data from [condition_occurrence] and [person] tables
+2025-12-02 13:28:27 - [INFO] - [10584] - [MainProcess] - [15336] - [MainThread] - prepare_data:prepare_data:load_source_data:73 - Successfully loaded source data
+2025-12-02 13:28:27 - [INFO] - [10584] - [MainProcess] - [15336] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:44 - Transforming data for clustering
+2025-12-02 13:28:27 - [INFO] - [10584] - [MainProcess] - [15336] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:87 - Starting data preparation for clustering
+2025-12-02 13:28:27 - [INFO] - [10584] - [MainProcess] - [15336] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:91 - Extracting conditions and patient data
+2025-12-02 13:28:27 - [INFO] - [10584] - [MainProcess] - [15336] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:95 - Starting initial transformation of conditions data
+2025-12-02 13:28:27 - [INFO] - [10584] - [MainProcess] - [15336] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:99 - Cleaning and splitting condition values
+2025-12-02 13:28:27 - [INFO] - [10584] - [MainProcess] - [15336] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:105 - Cleaning up values and removing duplicates
+2025-12-02 13:28:28 - [INFO] - [10584] - [MainProcess] - [15336] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:113 - Removing null values
+2025-12-02 13:28:28 - [INFO] - [10584] - [MainProcess] - [15336] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:117 - Creating binary indicators
+2025-12-02 13:28:28 - [INFO] - [10584] - [MainProcess] - [15336] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:121 - Transforming data to wide format
+2025-12-02 13:28:28 - [INFO] - [10584] - [MainProcess] - [15336] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:131 - Performing final data formatting and merging
+2025-12-02 13:28:28 - [INFO] - [10584] - [MainProcess] - [15336] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:148 - Successfully prepared clustering data with 9456 records
+2025-12-02 13:28:28 - [INFO] - [10584] - [MainProcess] - [15336] - [MainThread] - prepare_data:prepare_data:save_transformed_data:159 - Saving transformed data to clustering database
+2025-12-02 18:22:51 - [INFO] - [25408] - [MainProcess] - [11316] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-12-02 18:22:53 - [INFO] - [25408] - [MainProcess] - [11316] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-12-02 18:32:38 - [INFO] - [10864] - [MainProcess] - [11128] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-12-02 18:32:39 - [INFO] - [10864] - [MainProcess] - [11128] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-12-02 18:32:41 - [INFO] - [10864] - [MainProcess] - [11128] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:33 - Starting clustering pipeline
+2025-12-02 18:32:41 - [INFO] - [10864] - [MainProcess] - [11128] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:37 - Initializing data preparation
+2025-12-02 18:32:41 - [INFO] - [10864] - [MainProcess] - [11128] - [MainThread] - prepare_data:prepare_data:__init__:45 - Initializing ClusteringDataPreparation
+2025-12-02 18:32:41 - [INFO] - [10864] - [MainProcess] - [11128] - [MainThread] - prepare_data:prepare_data:__init__:56 - Successfully initialized database connections
+2025-12-02 18:32:41 - [INFO] - [10864] - [MainProcess] - [11128] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:41 - Loading source data from ODHSI
+2025-12-02 18:32:41 - [INFO] - [10864] - [MainProcess] - [11128] - [MainThread] - prepare_data:prepare_data:load_source_data:65 - Loading source data from ODHSI
+2025-12-02 18:32:41 - [INFO] - [10864] - [MainProcess] - [11128] - [MainThread] - prepare_data:prepare_data:load_source_data:67 - Loading ODHSI data from [condition_occurrence] and [person] tables
+2025-12-02 18:32:47 - [INFO] - [10864] - [MainProcess] - [11128] - [MainThread] - prepare_data:prepare_data:load_source_data:73 - Successfully loaded source data
+2025-12-02 18:32:47 - [INFO] - [10864] - [MainProcess] - [11128] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:44 - Transforming data for clustering
+2025-12-02 18:32:47 - [INFO] - [10864] - [MainProcess] - [11128] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:87 - Starting data preparation for clustering
+2025-12-02 18:32:47 - [INFO] - [10864] - [MainProcess] - [11128] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:91 - Extracting conditions and patient data
+2025-12-02 18:32:47 - [INFO] - [10864] - [MainProcess] - [11128] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:95 - Starting initial transformation of conditions data
+2025-12-02 18:32:47 - [INFO] - [10864] - [MainProcess] - [11128] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:99 - Cleaning and splitting condition values
+2025-12-02 18:32:48 - [INFO] - [10864] - [MainProcess] - [11128] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:105 - Cleaning up values and removing duplicates
+2025-12-02 18:32:48 - [INFO] - [10864] - [MainProcess] - [11128] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:113 - Removing null values
+2025-12-02 18:32:48 - [INFO] - [10864] - [MainProcess] - [11128] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:117 - Creating binary indicators
+2025-12-02 18:32:48 - [INFO] - [10864] - [MainProcess] - [11128] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:121 - Transforming data to wide format
+2025-12-02 18:32:48 - [INFO] - [10864] - [MainProcess] - [11128] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:131 - Performing final data formatting and merging
+2025-12-02 18:32:48 - [INFO] - [10864] - [MainProcess] - [11128] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:148 - Successfully prepared clustering data with 9456 records
+2025-12-02 18:32:48 - [INFO] - [10864] - [MainProcess] - [11128] - [MainThread] - prepare_data:prepare_data:save_transformed_data:159 - Saving transformed data to clustering database
+2025-12-02 18:32:48 - [DEBUG] - [10864] - [MainProcess] - [11128] - [MainThread] - prepare_data:prepare_data:save_transformed_data:185 - Final column names: ['person_id', 'col_1', 'A04', 'A31', 'A40', 'A41', 'A48', 'A49', 'A63', 'B00'] ...
+2025-12-02 18:32:48 - [INFO] - [10864] - [MainProcess] - [11128] - [MainThread] - prepare_data:prepare_data:save_transformed_data:186 - Total columns to save: 600
+2025-12-02 18:35:56 - [INFO] - [10864] - [MainProcess] - [11128] - [MainThread] - prepare_data:prepare_data:save_transformed_data:198 - Successfully saved 9456 records to clustering database
+2025-12-02 18:35:56 - [INFO] - [10864] - [MainProcess] - [11128] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:49 - Starting clustering analysis
+2025-12-02 18:35:56 - [INFO] - [10864] - [MainProcess] - [11128] - [MainThread] - cluster_data:cluster_data:__init__:49 - Initializing DataClustering
+2025-12-02 18:35:56 - [INFO] - [10864] - [MainProcess] - [11128] - [MainThread] - cluster_data:cluster_data:__init__:57 - Successfully initialized clustering setup
+2025-12-02 18:35:56 - [INFO] - [10864] - [MainProcess] - [11128] - [MainThread] - cluster_data:cluster_data:run_clustering_analysis:188 - Starting clustering analysis
+2025-12-02 18:35:56 - [INFO] - [10864] - [MainProcess] - [11128] - [MainThread] - cluster_data:cluster_data:find_optimal_k:69 - Finding optimal k in range (2, 11)
+2025-12-02 18:39:52 - [INFO] - [10864] - [MainProcess] - [11128] - [MainThread] - cluster_data:cluster_data:find_optimal_k:91 - Successfully generated and saved elbow curve
+2025-12-02 18:39:52 - [INFO] - [10864] - [MainProcess] - [11128] - [MainThread] - cluster_data:cluster_data:perform_clustering:105 - Performing clustering with k=5
+2025-12-02 18:42:06 - [INFO] - [10864] - [MainProcess] - [11128] - [MainThread] - cluster_data:cluster_data:perform_clustering:120 - Successfully performed clustering analysis
+2025-12-02 18:42:06 - [INFO] - [10864] - [MainProcess] - [11128] - [MainThread] - cluster_data:cluster_data:save_results:133 - Saving clustering results
+2025-12-02 18:42:06 - [INFO] - [10864] - [MainProcess] - [11128] - [MainThread] - cluster_data:cluster_data:save_results:135 - Saving clustering Data to [clustering_data] table
+2025-12-02 18:42:37 - [INFO] - [10864] - [MainProcess] - [11128] - [MainThread] - cluster_data:cluster_data:save_results:142 - Saving clustering Results to [clustering_results] table
+2025-12-02 18:42:37 - [INFO] - [10864] - [MainProcess] - [11128] - [MainThread] - cluster_data:cluster_data:save_results:156 - Successfully saved clustering results
+2025-12-02 18:42:37 - [INFO] - [10864] - [MainProcess] - [11128] - [MainThread] - cluster_data:cluster_data:run_clustering_analysis:203 - Completed clustering analysis
+2025-12-02 18:42:37 - [INFO] - [10864] - [MainProcess] - [11128] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:53 - Clustering pipeline completed successfully
+2025-12-02 18:43:02 - [INFO] - [9744] - [SpawnProcess-2] - [16908] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-12-02 18:43:04 - [INFO] - [9744] - [SpawnProcess-2] - [16908] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-12-02 18:43:11 - [INFO] - [28584] - [SpawnProcess-6] - [16476] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-12-02 18:43:12 - [INFO] - [17716] - [SpawnProcess-8] - [16096] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-12-02 18:43:13 - [INFO] - [14216] - [SpawnProcess-12] - [11988] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-12-02 18:43:13 - [INFO] - [6908] - [SpawnProcess-4] - [16036] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-12-02 18:43:13 - [INFO] - [27092] - [SpawnProcess-1] - [20304] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-12-02 18:43:14 - [INFO] - [9620] - [SpawnProcess-5] - [8452] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-12-02 18:43:14 - [INFO] - [19040] - [SpawnProcess-10] - [26540] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-12-02 18:43:14 - [INFO] - [27608] - [SpawnProcess-9] - [11836] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-12-02 18:43:14 - [INFO] - [20728] - [SpawnProcess-11] - [28020] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-12-02 18:43:15 - [INFO] - [11460] - [SpawnProcess-7] - [23756] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-12-02 18:43:15 - [INFO] - [28584] - [SpawnProcess-6] - [16476] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-12-02 18:43:15 - [INFO] - [13140] - [SpawnProcess-3] - [10580] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2025-12-02 18:43:16 - [INFO] - [17716] - [SpawnProcess-8] - [16096] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-12-02 18:43:17 - [INFO] - [14216] - [SpawnProcess-12] - [11988] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-12-02 18:43:17 - [INFO] - [6908] - [SpawnProcess-4] - [16036] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-12-02 18:43:17 - [INFO] - [19040] - [SpawnProcess-10] - [26540] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-12-02 18:43:17 - [INFO] - [9620] - [SpawnProcess-5] - [8452] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-12-02 18:43:17 - [INFO] - [27092] - [SpawnProcess-1] - [20304] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-12-02 18:43:18 - [INFO] - [27608] - [SpawnProcess-9] - [11836] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-12-02 18:43:18 - [INFO] - [20728] - [SpawnProcess-11] - [28020] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-12-02 18:43:19 - [INFO] - [11460] - [SpawnProcess-7] - [23756] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2025-12-02 18:43:19 - [INFO] - [13140] - [SpawnProcess-3] - [10580] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-12 13:24:27 - [INFO] - [18224] - [MainProcess] - [13620] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-12 13:24:28 - [INFO] - [18224] - [MainProcess] - [13620] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-12 15:52:41 - [INFO] - [5892] - [MainProcess] - [20800] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-12 15:52:42 - [INFO] - [5892] - [MainProcess] - [20800] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-12 15:58:18 - [INFO] - [21404] - [MainProcess] - [20200] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-12 15:58:18 - [INFO] - [21404] - [MainProcess] - [20200] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-12 16:01:34 - [INFO] - [22632] - [MainProcess] - [12256] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-12 16:01:35 - [INFO] - [22632] - [MainProcess] - [12256] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-12 16:05:40 - [INFO] - [8872] - [MainProcess] - [20652] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-12 16:05:40 - [INFO] - [8872] - [MainProcess] - [20652] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-12 16:13:06 - [INFO] - [21912] - [MainProcess] - [23544] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-12 16:13:07 - [INFO] - [21912] - [MainProcess] - [23544] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-12 16:25:36 - [INFO] - [21912] - [MainProcess] - [23544] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:33 - Starting clustering pipeline
+2026-06-12 16:25:36 - [INFO] - [21912] - [MainProcess] - [23544] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:37 - Initializing data preparation
+2026-06-12 16:25:36 - [INFO] - [21912] - [MainProcess] - [23544] - [MainThread] - prepare_data:prepare_data:__init__:45 - Initializing ClusteringDataPreparation
+2026-06-12 16:25:36 - [INFO] - [21912] - [MainProcess] - [23544] - [MainThread] - prepare_data:prepare_data:__init__:56 - Successfully initialized database connections
+2026-06-12 16:25:36 - [INFO] - [21912] - [MainProcess] - [23544] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:41 - Loading source data from ODHSI
+2026-06-12 16:25:36 - [INFO] - [21912] - [MainProcess] - [23544] - [MainThread] - prepare_data:prepare_data:load_source_data:65 - Loading source data from ODHSI
+2026-06-12 16:25:36 - [INFO] - [21912] - [MainProcess] - [23544] - [MainThread] - prepare_data:prepare_data:load_source_data:67 - Loading ODHSI data from [condition_occurrence] and [person] tables
+2026-06-12 16:25:39 - [INFO] - [21912] - [MainProcess] - [23544] - [MainThread] - prepare_data:prepare_data:load_source_data:73 - Successfully loaded source data
+2026-06-12 16:25:39 - [INFO] - [21912] - [MainProcess] - [23544] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:44 - Transforming data for clustering
+2026-06-12 16:25:39 - [INFO] - [21912] - [MainProcess] - [23544] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:87 - Starting data preparation for clustering
+2026-06-12 16:25:39 - [INFO] - [21912] - [MainProcess] - [23544] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:91 - Extracting conditions and patient data
+2026-06-12 16:25:39 - [INFO] - [21912] - [MainProcess] - [23544] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:95 - Starting initial transformation of conditions data
+2026-06-12 16:25:39 - [INFO] - [21912] - [MainProcess] - [23544] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:99 - Cleaning and splitting condition values
+2026-06-12 16:25:40 - [INFO] - [21912] - [MainProcess] - [23544] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:105 - Cleaning up values and removing duplicates
+2026-06-12 16:25:40 - [INFO] - [21912] - [MainProcess] - [23544] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:113 - Removing null values
+2026-06-12 16:25:40 - [INFO] - [21912] - [MainProcess] - [23544] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:117 - Creating binary indicators
+2026-06-12 16:25:40 - [INFO] - [21912] - [MainProcess] - [23544] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:121 - Transforming data to wide format
+2026-06-12 16:25:40 - [INFO] - [21912] - [MainProcess] - [23544] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:131 - Performing final data formatting and merging
+2026-06-12 16:25:40 - [INFO] - [21912] - [MainProcess] - [23544] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:148 - Successfully prepared clustering data with 9456 records
+2026-06-12 16:25:40 - [INFO] - [21912] - [MainProcess] - [23544] - [MainThread] - prepare_data:prepare_data:save_transformed_data:159 - Saving transformed data to clustering database
+2026-06-12 16:25:40 - [DEBUG] - [21912] - [MainProcess] - [23544] - [MainThread] - prepare_data:prepare_data:save_transformed_data:185 - Final column names: ['person_id', 'col_1', 'A04', 'A31', 'A40', 'A41', 'A48', 'A49', 'A63', 'B00'] ...
+2026-06-12 16:25:40 - [INFO] - [21912] - [MainProcess] - [23544] - [MainThread] - prepare_data:prepare_data:save_transformed_data:186 - Total columns to save: 600
+2026-06-12 16:28:07 - [INFO] - [21912] - [MainProcess] - [23544] - [MainThread] - prepare_data:prepare_data:save_transformed_data:198 - Successfully saved 9456 records to clustering database
+2026-06-12 16:28:07 - [INFO] - [21912] - [MainProcess] - [23544] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:49 - Starting clustering analysis
+2026-06-12 16:28:07 - [INFO] - [21912] - [MainProcess] - [23544] - [MainThread] - cluster_data:cluster_data:__init__:49 - Initializing DataClustering
+2026-06-12 16:28:08 - [INFO] - [21912] - [MainProcess] - [23544] - [MainThread] - cluster_data:cluster_data:__init__:57 - Successfully initialized clustering setup
+2026-06-12 16:28:08 - [INFO] - [21912] - [MainProcess] - [23544] - [MainThread] - cluster_data:cluster_data:run_clustering_analysis:188 - Starting clustering analysis
+2026-06-12 16:28:08 - [INFO] - [21912] - [MainProcess] - [23544] - [MainThread] - cluster_data:cluster_data:find_optimal_k:69 - Finding optimal k in range (2, 11)
+2026-06-12 16:30:36 - [INFO] - [15468] - [MainProcess] - [23320] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-12 16:30:37 - [INFO] - [15468] - [MainProcess] - [23320] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 00:55:26 - [INFO] - [11488] - [MainProcess] - [27872] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 00:55:27 - [INFO] - [11488] - [MainProcess] - [27872] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 00:55:30 - [INFO] - [11488] - [MainProcess] - [27872] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:42 - Starting clustering pipeline
+2026-06-13 00:55:30 - [INFO] - [11488] - [MainProcess] - [27872] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:46 - Initializing data preparation
+2026-06-13 00:55:30 - [INFO] - [11488] - [MainProcess] - [27872] - [MainThread] - prepare_data:prepare_data:__init__:51 - Initializing ClusteringDataPreparation
+2026-06-13 00:55:30 - [INFO] - [11488] - [MainProcess] - [27872] - [MainThread] - prepare_data:prepare_data:__init__:63 - Successfully initialized database connections
+2026-06-13 00:55:30 - [INFO] - [11488] - [MainProcess] - [27872] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:53 - Loading source data from ODHSI
+2026-06-13 00:55:30 - [INFO] - [11488] - [MainProcess] - [27872] - [MainThread] - prepare_data:prepare_data:load_source_data:72 - Loading source data from ODHSI
+2026-06-13 00:55:30 - [INFO] - [11488] - [MainProcess] - [27872] - [MainThread] - prepare_data:prepare_data:load_source_data:74 - Loading ODHSI data from [condition_occurrence] and [person] tables
+2026-06-13 00:55:34 - [INFO] - [11488] - [MainProcess] - [27872] - [MainThread] - prepare_data:prepare_data:load_source_data:80 - Successfully loaded source data
+2026-06-13 00:55:34 - [INFO] - [11488] - [MainProcess] - [27872] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:56 - Transforming data for clustering
+2026-06-13 00:55:34 - [INFO] - [11488] - [MainProcess] - [27872] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:94 - Starting data preparation for clustering
+2026-06-13 00:55:34 - [INFO] - [11488] - [MainProcess] - [27872] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:96 - Extracting conditions and patient data
+2026-06-13 00:55:34 - [INFO] - [11488] - [MainProcess] - [27872] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:108 - Using all available condition_occurrence rows for clustering features
+2026-06-13 00:55:34 - [INFO] - [11488] - [MainProcess] - [27872] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:113 - Cleaning and splitting condition values
+2026-06-13 00:55:35 - [INFO] - [11488] - [MainProcess] - [27872] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:120 - Cleaning up values and removing duplicates
+2026-06-13 00:55:35 - [INFO] - [11488] - [MainProcess] - [27872] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:128 - Removing null values
+2026-06-13 00:55:35 - [INFO] - [11488] - [MainProcess] - [27872] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:134 - Creating binary indicators
+2026-06-13 00:55:35 - [INFO] - [11488] - [MainProcess] - [27872] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:138 - Transforming data to wide format
+2026-06-13 00:55:35 - [INFO] - [11488] - [MainProcess] - [27872] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:148 - Performing final data formatting and merging
+2026-06-13 00:55:35 - [INFO] - [11488] - [MainProcess] - [27872] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:165 - Successfully prepared clustering data with 9456 records
+2026-06-13 00:55:35 - [INFO] - [11488] - [MainProcess] - [27872] - [MainThread] - prepare_data:prepare_data:save_transformed_data:176 - Saving transformed data to clustering database
+2026-06-13 00:55:35 - [DEBUG] - [11488] - [MainProcess] - [27872] - [MainThread] - prepare_data:prepare_data:save_transformed_data:202 - Final column names: ['person_id', 'A04', 'A31', 'A40', 'A41', 'A48', 'A49', 'A63', 'B00', 'B02'] ...
+2026-06-13 00:55:35 - [INFO] - [11488] - [MainProcess] - [27872] - [MainThread] - prepare_data:prepare_data:save_transformed_data:203 - Total columns to save: 600
+2026-06-13 00:57:30 - [INFO] - [14028] - [MainProcess] - [26028] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 00:57:30 - [INFO] - [14028] - [MainProcess] - [26028] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 00:57:32 - [INFO] - [14028] - [MainProcess] - [26028] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:42 - Starting clustering pipeline
+2026-06-13 00:57:32 - [INFO] - [14028] - [MainProcess] - [26028] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:46 - Initializing data preparation
+2026-06-13 00:57:32 - [INFO] - [14028] - [MainProcess] - [26028] - [MainThread] - prepare_data:prepare_data:__init__:51 - Initializing ClusteringDataPreparation
+2026-06-13 00:57:32 - [INFO] - [14028] - [MainProcess] - [26028] - [MainThread] - prepare_data:prepare_data:__init__:63 - Successfully initialized database connections
+2026-06-13 00:57:32 - [INFO] - [14028] - [MainProcess] - [26028] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:53 - Loading source data from ODHSI
+2026-06-13 00:57:32 - [INFO] - [14028] - [MainProcess] - [26028] - [MainThread] - prepare_data:prepare_data:load_source_data:72 - Loading source data from ODHSI
+2026-06-13 00:57:32 - [INFO] - [14028] - [MainProcess] - [26028] - [MainThread] - prepare_data:prepare_data:load_source_data:74 - Loading ODHSI data from [condition_occurrence] and [person] tables
+2026-06-13 00:57:36 - [INFO] - [14028] - [MainProcess] - [26028] - [MainThread] - prepare_data:prepare_data:load_source_data:80 - Successfully loaded source data
+2026-06-13 00:57:36 - [INFO] - [14028] - [MainProcess] - [26028] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:56 - Transforming data for clustering
+2026-06-13 00:57:36 - [INFO] - [14028] - [MainProcess] - [26028] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:94 - Starting data preparation for clustering
+2026-06-13 00:57:36 - [INFO] - [14028] - [MainProcess] - [26028] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:96 - Extracting conditions and patient data
+2026-06-13 00:57:36 - [INFO] - [14028] - [MainProcess] - [26028] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:108 - Using all available condition_occurrence rows for clustering features
+2026-06-13 00:57:36 - [INFO] - [14028] - [MainProcess] - [26028] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:113 - Cleaning and splitting condition values
+2026-06-13 00:57:37 - [INFO] - [14028] - [MainProcess] - [26028] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:120 - Cleaning up values and removing duplicates
+2026-06-13 00:57:37 - [INFO] - [14028] - [MainProcess] - [26028] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:128 - Removing null values
+2026-06-13 00:57:37 - [INFO] - [14028] - [MainProcess] - [26028] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:134 - Creating binary indicators
+2026-06-13 00:57:37 - [INFO] - [14028] - [MainProcess] - [26028] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:138 - Transforming data to wide format
+2026-06-13 00:57:37 - [INFO] - [14028] - [MainProcess] - [26028] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:148 - Performing final data formatting and merging
+2026-06-13 00:57:38 - [INFO] - [14028] - [MainProcess] - [26028] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:165 - Successfully prepared clustering data with 9456 records
+2026-06-13 00:57:38 - [INFO] - [14028] - [MainProcess] - [26028] - [MainThread] - prepare_data:prepare_data:save_transformed_data:176 - Saving transformed data to clustering database
+2026-06-13 00:57:38 - [DEBUG] - [14028] - [MainProcess] - [26028] - [MainThread] - prepare_data:prepare_data:save_transformed_data:202 - Final column names: ['person_id', 'A04', 'A31', 'A40', 'A41', 'A48', 'A49', 'A63', 'B00', 'B02'] ...
+2026-06-13 00:57:38 - [INFO] - [14028] - [MainProcess] - [26028] - [MainThread] - prepare_data:prepare_data:save_transformed_data:203 - Total columns to save: 600
+2026-06-13 01:00:10 - [INFO] - [14028] - [MainProcess] - [26028] - [MainThread] - prepare_data:prepare_data:save_transformed_data:215 - Successfully saved 9456 records to clustering database
+2026-06-13 01:00:10 - [INFO] - [14028] - [MainProcess] - [26028] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:61 - Starting clustering analysis in mode [assign_new]
+2026-06-13 01:00:10 - [INFO] - [14028] - [MainProcess] - [26028] - [MainThread] - cluster_data:cluster_data:__init__:61 - Initializing DataClustering
+2026-06-13 01:00:10 - [INFO] - [14028] - [MainProcess] - [26028] - [MainThread] - cluster_data:cluster_data:__init__:79 - Successfully initialized clustering setup
+2026-06-13 01:00:10 - [INFO] - [14028] - [MainProcess] - [26028] - [MainThread] - cluster_data:cluster_data:run_clustering_analysis:383 - Starting clustering analysis
+2026-06-13 01:00:10 - [INFO] - [14028] - [MainProcess] - [26028] - [MainThread] - cluster_data:cluster_data:find_optimal_k:91 - Finding optimal k in range (2, 11)
+2026-06-13 01:00:10 - [INFO] - [14028] - [MainProcess] - [26028] - [MainThread] - cluster_data:cluster_data:find_optimal_k:95 - Using configured fixed cluster count k=5
+2026-06-13 01:00:10 - [INFO] - [14028] - [MainProcess] - [26028] - [MainThread] - cluster_data:cluster_data:perform_clustering:141 - Performing clustering with k=5
+2026-06-13 01:03:11 - [INFO] - [13892] - [MainProcess] - [27160] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 01:03:12 - [INFO] - [13892] - [MainProcess] - [27160] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 01:03:15 - [INFO] - [13892] - [MainProcess] - [27160] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:42 - Starting clustering pipeline
+2026-06-13 01:03:15 - [INFO] - [13892] - [MainProcess] - [27160] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:46 - Initializing data preparation
+2026-06-13 01:03:15 - [INFO] - [13892] - [MainProcess] - [27160] - [MainThread] - prepare_data:prepare_data:__init__:51 - Initializing ClusteringDataPreparation
+2026-06-13 01:03:15 - [INFO] - [13892] - [MainProcess] - [27160] - [MainThread] - prepare_data:prepare_data:__init__:63 - Successfully initialized database connections
+2026-06-13 01:03:15 - [INFO] - [13892] - [MainProcess] - [27160] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:53 - Loading source data from ODHSI
+2026-06-13 01:03:15 - [INFO] - [13892] - [MainProcess] - [27160] - [MainThread] - prepare_data:prepare_data:load_source_data:72 - Loading source data from ODHSI
+2026-06-13 01:03:15 - [INFO] - [13892] - [MainProcess] - [27160] - [MainThread] - prepare_data:prepare_data:load_source_data:74 - Loading ODHSI data from [condition_occurrence] and [person] tables
+2026-06-13 01:03:20 - [INFO] - [13892] - [MainProcess] - [27160] - [MainThread] - prepare_data:prepare_data:load_source_data:80 - Successfully loaded source data
+2026-06-13 01:03:20 - [INFO] - [13892] - [MainProcess] - [27160] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:56 - Transforming data for clustering
+2026-06-13 01:03:20 - [INFO] - [13892] - [MainProcess] - [27160] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:94 - Starting data preparation for clustering
+2026-06-13 01:03:20 - [INFO] - [13892] - [MainProcess] - [27160] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:96 - Extracting conditions and patient data
+2026-06-13 01:03:20 - [INFO] - [13892] - [MainProcess] - [27160] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:108 - Using all available condition_occurrence rows for clustering features
+2026-06-13 01:03:20 - [INFO] - [13892] - [MainProcess] - [27160] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:113 - Cleaning and splitting condition values
+2026-06-13 01:03:21 - [INFO] - [13892] - [MainProcess] - [27160] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:120 - Cleaning up values and removing duplicates
+2026-06-13 01:03:21 - [INFO] - [13892] - [MainProcess] - [27160] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:128 - Removing null values
+2026-06-13 01:03:21 - [INFO] - [13892] - [MainProcess] - [27160] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:134 - Creating binary indicators
+2026-06-13 01:03:21 - [INFO] - [13892] - [MainProcess] - [27160] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:138 - Transforming data to wide format
+2026-06-13 01:03:22 - [INFO] - [13892] - [MainProcess] - [27160] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:148 - Performing final data formatting and merging
+2026-06-13 01:03:22 - [INFO] - [13892] - [MainProcess] - [27160] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:165 - Successfully prepared clustering data with 9456 records
+2026-06-13 01:03:22 - [INFO] - [13892] - [MainProcess] - [27160] - [MainThread] - prepare_data:prepare_data:save_transformed_data:176 - Saving transformed data to clustering database
+2026-06-13 01:03:22 - [DEBUG] - [13892] - [MainProcess] - [27160] - [MainThread] - prepare_data:prepare_data:save_transformed_data:202 - Final column names: ['person_id', 'A04', 'A31', 'A40', 'A41', 'A48', 'A49', 'A63', 'B00', 'B02'] ...
+2026-06-13 01:03:22 - [INFO] - [13892] - [MainProcess] - [27160] - [MainThread] - prepare_data:prepare_data:save_transformed_data:203 - Total columns to save: 600
+2026-06-13 01:05:19 - [INFO] - [13892] - [MainProcess] - [27160] - [MainThread] - prepare_data:prepare_data:save_transformed_data:215 - Successfully saved 9456 records to clustering database
+2026-06-13 01:05:19 - [INFO] - [13892] - [MainProcess] - [27160] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:61 - Starting clustering analysis in mode [assign_new]
+2026-06-13 01:05:19 - [INFO] - [13892] - [MainProcess] - [27160] - [MainThread] - cluster_data:cluster_data:__init__:61 - Initializing DataClustering
+2026-06-13 01:05:19 - [INFO] - [13892] - [MainProcess] - [27160] - [MainThread] - cluster_data:cluster_data:__init__:79 - Successfully initialized clustering setup
+2026-06-13 01:05:19 - [INFO] - [13892] - [MainProcess] - [27160] - [MainThread] - cluster_data:cluster_data:run_clustering_analysis:383 - Starting clustering analysis
+2026-06-13 01:05:19 - [INFO] - [13892] - [MainProcess] - [27160] - [MainThread] - cluster_data:cluster_data:find_optimal_k:91 - Finding optimal k in range (2, 11)
+2026-06-13 01:05:19 - [INFO] - [13892] - [MainProcess] - [27160] - [MainThread] - cluster_data:cluster_data:find_optimal_k:95 - Using configured fixed cluster count k=5
+2026-06-13 01:05:19 - [INFO] - [13892] - [MainProcess] - [27160] - [MainThread] - cluster_data:cluster_data:perform_clustering:141 - Performing clustering with k=5
+2026-06-13 01:06:38 - [INFO] - [13892] - [MainProcess] - [27160] - [MainThread] - cluster_data:cluster_data:perform_clustering:158 - Successfully performed clustering analysis
+2026-06-13 01:06:38 - [INFO] - [13892] - [MainProcess] - [27160] - [MainThread] - cluster_data:cluster_data:_save_model_artifacts:187 - Saved KModes model artifacts to [deliverables\clustering\model]
+2026-06-13 01:06:38 - [INFO] - [13892] - [MainProcess] - [27160] - [MainThread] - cluster_data:cluster_data:save_results:328 - Saving clustering results
+2026-06-13 01:06:38 - [INFO] - [13892] - [MainProcess] - [27160] - [MainThread] - cluster_data:cluster_data:_save_patient_clusters:296 - Saving patient cluster mapping to [patient_clusters] table
+2026-06-13 01:06:39 - [INFO] - [13892] - [MainProcess] - [27160] - [MainThread] - cluster_data:cluster_data:_save_cluster_results:311 - Saving clustering Results to [clustering_results] table
+2026-06-13 01:06:39 - [INFO] - [13892] - [MainProcess] - [27160] - [MainThread] - cluster_data:cluster_data:save_results:346 - Successfully saved clustering results
+2026-06-13 01:06:39 - [INFO] - [13892] - [MainProcess] - [27160] - [MainThread] - cluster_data:cluster_data:run_clustering_analysis:406 - Completed clustering analysis
+2026-06-13 01:06:39 - [INFO] - [13892] - [MainProcess] - [27160] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:65 - Clustering pipeline completed successfully
+2026-06-13 01:08:36 - [INFO] - [4724] - [MainProcess] - [27928] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 01:08:37 - [INFO] - [4724] - [MainProcess] - [27928] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 01:08:38 - [INFO] - [4724] - [MainProcess] - [27928] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:42 - Starting clustering pipeline
+2026-06-13 01:08:38 - [INFO] - [4724] - [MainProcess] - [27928] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:46 - Initializing data preparation
+2026-06-13 01:08:38 - [INFO] - [4724] - [MainProcess] - [27928] - [MainThread] - prepare_data:prepare_data:__init__:51 - Initializing ClusteringDataPreparation
+2026-06-13 01:08:38 - [INFO] - [4724] - [MainProcess] - [27928] - [MainThread] - prepare_data:prepare_data:__init__:63 - Successfully initialized database connections
+2026-06-13 01:08:38 - [INFO] - [4724] - [MainProcess] - [27928] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:53 - Loading source data from ODHSI
+2026-06-13 01:08:38 - [INFO] - [4724] - [MainProcess] - [27928] - [MainThread] - prepare_data:prepare_data:load_source_data:72 - Loading source data from ODHSI
+2026-06-13 01:08:38 - [INFO] - [4724] - [MainProcess] - [27928] - [MainThread] - prepare_data:prepare_data:load_source_data:74 - Loading ODHSI data from [condition_occurrence] and [person] tables
+2026-06-13 01:08:42 - [INFO] - [4724] - [MainProcess] - [27928] - [MainThread] - prepare_data:prepare_data:load_source_data:80 - Successfully loaded source data
+2026-06-13 01:08:42 - [INFO] - [4724] - [MainProcess] - [27928] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:56 - Transforming data for clustering
+2026-06-13 01:08:42 - [INFO] - [4724] - [MainProcess] - [27928] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:94 - Starting data preparation for clustering
+2026-06-13 01:08:42 - [INFO] - [4724] - [MainProcess] - [27928] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:96 - Extracting conditions and patient data
+2026-06-13 01:08:42 - [INFO] - [4724] - [MainProcess] - [27928] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:108 - Using all available condition_occurrence rows for clustering features
+2026-06-13 01:08:42 - [INFO] - [4724] - [MainProcess] - [27928] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:113 - Cleaning and splitting condition values
+2026-06-13 01:08:43 - [INFO] - [4724] - [MainProcess] - [27928] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:120 - Cleaning up values and removing duplicates
+2026-06-13 01:08:43 - [INFO] - [4724] - [MainProcess] - [27928] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:128 - Removing null values
+2026-06-13 01:08:43 - [INFO] - [4724] - [MainProcess] - [27928] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:134 - Creating binary indicators
+2026-06-13 01:08:43 - [INFO] - [4724] - [MainProcess] - [27928] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:138 - Transforming data to wide format
+2026-06-13 01:08:43 - [INFO] - [4724] - [MainProcess] - [27928] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:148 - Performing final data formatting and merging
+2026-06-13 01:08:43 - [INFO] - [4724] - [MainProcess] - [27928] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:165 - Successfully prepared clustering data with 9456 records
+2026-06-13 01:08:43 - [INFO] - [4724] - [MainProcess] - [27928] - [MainThread] - prepare_data:prepare_data:save_transformed_data:176 - Saving transformed data to clustering database
+2026-06-13 01:08:43 - [DEBUG] - [4724] - [MainProcess] - [27928] - [MainThread] - prepare_data:prepare_data:save_transformed_data:202 - Final column names: ['person_id', 'A04', 'A31', 'A40', 'A41', 'A48', 'A49', 'A63', 'B00', 'B02'] ...
+2026-06-13 01:08:43 - [INFO] - [4724] - [MainProcess] - [27928] - [MainThread] - prepare_data:prepare_data:save_transformed_data:203 - Total columns to save: 600
+2026-06-13 01:10:44 - [INFO] - [4724] - [MainProcess] - [27928] - [MainThread] - prepare_data:prepare_data:save_transformed_data:215 - Successfully saved 9456 records to clustering database
+2026-06-13 01:10:44 - [INFO] - [4724] - [MainProcess] - [27928] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:61 - Starting clustering analysis in mode [assign_new]
+2026-06-13 01:10:44 - [INFO] - [4724] - [MainProcess] - [27928] - [MainThread] - cluster_data:cluster_data:__init__:61 - Initializing DataClustering
+2026-06-13 01:10:44 - [INFO] - [4724] - [MainProcess] - [27928] - [MainThread] - cluster_data:cluster_data:__init__:79 - Successfully initialized clustering setup
+2026-06-13 01:10:44 - [INFO] - [4724] - [MainProcess] - [27928] - [MainThread] - cluster_data:cluster_data:run_clustering_analysis:383 - Starting clustering analysis
+2026-06-13 01:10:44 - [INFO] - [4724] - [MainProcess] - [27928] - [MainThread] - cluster_data:cluster_data:assign_new_patients:246 - Assigning clusters for patients without existing cluster mappings
+2026-06-13 01:10:44 - [INFO] - [4724] - [MainProcess] - [27928] - [MainThread] - cluster_data:cluster_data:_load_model_artifacts:197 - Loaded KModes model artifacts from [deliverables\clustering\model]
+2026-06-13 01:10:44 - [INFO] - [4724] - [MainProcess] - [27928] - [MainThread] - cluster_data:cluster_data:assign_new_patients:258 - No new patients found for cluster assignment
+2026-06-13 01:10:45 - [INFO] - [4724] - [MainProcess] - [27928] - [MainThread] - cluster_data:cluster_data:run_clustering_analysis:406 - Completed clustering analysis
+2026-06-13 01:10:45 - [INFO] - [4724] - [MainProcess] - [27928] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:65 - Clustering pipeline completed successfully
+2026-06-13 01:22:21 - [INFO] - [11096] - [MainProcess] - [25548] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 01:22:22 - [INFO] - [11096] - [MainProcess] - [25548] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 01:22:23 - [INFO] - [11096] - [MainProcess] - [25548] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:42 - Starting clustering pipeline
+2026-06-13 01:22:23 - [INFO] - [11096] - [MainProcess] - [25548] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:46 - Initializing data preparation
+2026-06-13 01:22:23 - [INFO] - [11096] - [MainProcess] - [25548] - [MainThread] - prepare_data:prepare_data:__init__:51 - Initializing ClusteringDataPreparation
+2026-06-13 01:22:23 - [INFO] - [11096] - [MainProcess] - [25548] - [MainThread] - prepare_data:prepare_data:__init__:63 - Successfully initialized database connections
+2026-06-13 01:22:23 - [INFO] - [11096] - [MainProcess] - [25548] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:53 - Loading source data from ODHSI
+2026-06-13 01:22:23 - [INFO] - [11096] - [MainProcess] - [25548] - [MainThread] - prepare_data:prepare_data:load_source_data:72 - Loading source data from ODHSI
+2026-06-13 01:22:23 - [INFO] - [11096] - [MainProcess] - [25548] - [MainThread] - prepare_data:prepare_data:load_source_data:74 - Loading ODHSI data from [condition_occurrence] and [person] tables
+2026-06-13 01:22:27 - [INFO] - [11096] - [MainProcess] - [25548] - [MainThread] - prepare_data:prepare_data:load_source_data:80 - Successfully loaded source data
+2026-06-13 01:22:27 - [INFO] - [11096] - [MainProcess] - [25548] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:56 - Transforming data for clustering
+2026-06-13 01:22:27 - [INFO] - [11096] - [MainProcess] - [25548] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:94 - Starting data preparation for clustering
+2026-06-13 01:22:27 - [INFO] - [11096] - [MainProcess] - [25548] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:96 - Extracting conditions and patient data
+2026-06-13 01:22:27 - [INFO] - [11096] - [MainProcess] - [25548] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:108 - Using all available condition_occurrence rows for clustering features
+2026-06-13 01:22:27 - [INFO] - [11096] - [MainProcess] - [25548] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:113 - Cleaning and splitting condition values
+2026-06-13 01:22:28 - [INFO] - [11096] - [MainProcess] - [25548] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:120 - Cleaning up values and removing duplicates
+2026-06-13 01:22:28 - [INFO] - [11096] - [MainProcess] - [25548] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:128 - Removing null values
+2026-06-13 01:22:28 - [INFO] - [11096] - [MainProcess] - [25548] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:134 - Creating binary indicators
+2026-06-13 01:22:28 - [INFO] - [11096] - [MainProcess] - [25548] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:138 - Transforming data to wide format
+2026-06-13 01:22:28 - [INFO] - [11096] - [MainProcess] - [25548] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:148 - Performing final data formatting and merging
+2026-06-13 01:22:29 - [INFO] - [11096] - [MainProcess] - [25548] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:165 - Successfully prepared clustering data with 9456 records
+2026-06-13 01:22:29 - [INFO] - [11096] - [MainProcess] - [25548] - [MainThread] - prepare_data:prepare_data:save_transformed_data:176 - Saving transformed data to clustering database
+2026-06-13 01:22:29 - [DEBUG] - [11096] - [MainProcess] - [25548] - [MainThread] - prepare_data:prepare_data:save_transformed_data:202 - Final column names: ['person_id', 'A04', 'A31', 'A40', 'A41', 'A48', 'A49', 'A63', 'B00', 'B02'] ...
+2026-06-13 01:22:29 - [INFO] - [11096] - [MainProcess] - [25548] - [MainThread] - prepare_data:prepare_data:save_transformed_data:203 - Total columns to save: 600
+2026-06-13 10:46:21 - [INFO] - [27872] - [MainProcess] - [21756] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:46:23 - [INFO] - [27872] - [MainProcess] - [21756] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:46:38 - [INFO] - [24880] - [SpawnProcess-1] - [9064] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:46:39 - [INFO] - [24880] - [SpawnProcess-1] - [9064] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:46:48 - [INFO] - [11204] - [SpawnProcess-2] - [26180] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:46:48 - [INFO] - [11204] - [SpawnProcess-2] - [26180] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:46:59 - [INFO] - [24024] - [SpawnProcess-3] - [27124] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:47:00 - [INFO] - [24024] - [SpawnProcess-3] - [27124] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:47:10 - [INFO] - [28104] - [SpawnProcess-4] - [26140] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:47:11 - [INFO] - [28104] - [SpawnProcess-4] - [26140] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:47:23 - [INFO] - [21696] - [SpawnProcess-5] - [27008] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:47:23 - [INFO] - [21696] - [SpawnProcess-5] - [27008] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:47:33 - [INFO] - [18712] - [SpawnProcess-6] - [24952] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:47:33 - [INFO] - [18712] - [SpawnProcess-6] - [24952] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:47:46 - [INFO] - [5812] - [SpawnProcess-7] - [13672] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:47:46 - [INFO] - [5812] - [SpawnProcess-7] - [13672] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:47:57 - [INFO] - [18116] - [SpawnProcess-8] - [26692] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:47:58 - [INFO] - [18116] - [SpawnProcess-8] - [26692] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:48:10 - [INFO] - [8508] - [SpawnProcess-9] - [16080] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:48:10 - [INFO] - [8508] - [SpawnProcess-9] - [16080] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:48:22 - [INFO] - [28636] - [SpawnProcess-10] - [17296] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:48:22 - [INFO] - [28636] - [SpawnProcess-10] - [17296] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:48:34 - [INFO] - [10540] - [SpawnProcess-11] - [6336] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:48:35 - [INFO] - [10540] - [SpawnProcess-11] - [6336] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:48:46 - [INFO] - [28664] - [SpawnProcess-12] - [27728] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:48:46 - [INFO] - [28664] - [SpawnProcess-12] - [27728] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:49:14 - [INFO] - [19156] - [SpawnProcess-13] - [26784] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:49:15 - [INFO] - [19156] - [SpawnProcess-13] - [26784] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:49:25 - [INFO] - [16352] - [SpawnProcess-14] - [17228] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:49:25 - [INFO] - [16352] - [SpawnProcess-14] - [17228] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:49:34 - [INFO] - [3168] - [SpawnProcess-15] - [21160] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:49:35 - [INFO] - [3168] - [SpawnProcess-15] - [21160] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:49:45 - [INFO] - [13924] - [SpawnProcess-16] - [2084] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:49:46 - [INFO] - [13924] - [SpawnProcess-16] - [2084] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:49:56 - [INFO] - [28604] - [SpawnProcess-17] - [23076] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:49:57 - [INFO] - [28604] - [SpawnProcess-17] - [23076] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:50:05 - [INFO] - [23872] - [SpawnProcess-18] - [24672] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:50:05 - [INFO] - [23872] - [SpawnProcess-18] - [24672] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:50:15 - [INFO] - [25032] - [SpawnProcess-19] - [24048] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:50:15 - [INFO] - [25032] - [SpawnProcess-19] - [24048] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:50:25 - [INFO] - [24356] - [SpawnProcess-20] - [11216] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:50:25 - [INFO] - [24356] - [SpawnProcess-20] - [11216] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:50:35 - [INFO] - [25812] - [SpawnProcess-21] - [16228] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:50:36 - [INFO] - [25812] - [SpawnProcess-21] - [16228] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:50:45 - [INFO] - [16316] - [SpawnProcess-22] - [27148] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:50:46 - [INFO] - [16316] - [SpawnProcess-22] - [27148] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:50:55 - [INFO] - [6116] - [SpawnProcess-23] - [26600] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:50:55 - [INFO] - [6116] - [SpawnProcess-23] - [26600] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:51:05 - [INFO] - [27320] - [SpawnProcess-24] - [12824] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:51:06 - [INFO] - [27320] - [SpawnProcess-24] - [12824] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:51:35 - [INFO] - [7848] - [SpawnProcess-25] - [22764] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:51:36 - [INFO] - [7848] - [SpawnProcess-25] - [22764] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:51:48 - [INFO] - [25260] - [SpawnProcess-26] - [15540] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:51:49 - [INFO] - [25260] - [SpawnProcess-26] - [15540] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:51:59 - [INFO] - [27936] - [SpawnProcess-27] - [24360] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:52:00 - [INFO] - [27936] - [SpawnProcess-27] - [24360] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:52:10 - [INFO] - [14636] - [SpawnProcess-28] - [16032] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:52:11 - [INFO] - [14636] - [SpawnProcess-28] - [16032] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:52:24 - [INFO] - [12972] - [SpawnProcess-29] - [26684] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:52:25 - [INFO] - [12972] - [SpawnProcess-29] - [26684] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:52:32 - [INFO] - [16764] - [SpawnProcess-30] - [26028] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:52:33 - [INFO] - [16764] - [SpawnProcess-30] - [26028] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:52:43 - [INFO] - [22472] - [SpawnProcess-31] - [15160] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:52:44 - [INFO] - [22472] - [SpawnProcess-31] - [15160] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:52:53 - [INFO] - [13808] - [SpawnProcess-32] - [14860] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:52:54 - [INFO] - [13808] - [SpawnProcess-32] - [14860] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:53:03 - [INFO] - [19504] - [SpawnProcess-33] - [4612] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:53:04 - [INFO] - [19504] - [SpawnProcess-33] - [4612] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:53:13 - [INFO] - [9144] - [SpawnProcess-34] - [496] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:53:14 - [INFO] - [9144] - [SpawnProcess-34] - [496] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:53:24 - [INFO] - [2932] - [SpawnProcess-35] - [14968] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:53:24 - [INFO] - [2932] - [SpawnProcess-35] - [14968] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:53:34 - [INFO] - [21572] - [SpawnProcess-36] - [19308] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:53:35 - [INFO] - [21572] - [SpawnProcess-36] - [19308] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:54:14 - [INFO] - [11540] - [SpawnProcess-37] - [10532] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:54:14 - [INFO] - [11540] - [SpawnProcess-37] - [10532] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:54:22 - [INFO] - [26752] - [SpawnProcess-38] - [26924] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:54:22 - [INFO] - [26752] - [SpawnProcess-38] - [26924] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:54:30 - [INFO] - [23952] - [SpawnProcess-39] - [25284] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:54:30 - [INFO] - [23952] - [SpawnProcess-39] - [25284] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:54:38 - [INFO] - [25984] - [SpawnProcess-40] - [28296] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:54:38 - [INFO] - [25984] - [SpawnProcess-40] - [28296] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:54:49 - [INFO] - [27824] - [SpawnProcess-41] - [26240] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:54:49 - [INFO] - [27824] - [SpawnProcess-41] - [26240] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:54:58 - [INFO] - [16188] - [SpawnProcess-42] - [24288] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:54:59 - [INFO] - [16188] - [SpawnProcess-42] - [24288] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:55:14 - [INFO] - [25976] - [SpawnProcess-43] - [15672] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:55:15 - [INFO] - [25976] - [SpawnProcess-43] - [15672] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:55:30 - [INFO] - [20536] - [SpawnProcess-44] - [16404] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:55:31 - [INFO] - [20536] - [SpawnProcess-44] - [16404] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:55:47 - [INFO] - [25744] - [SpawnProcess-45] - [25592] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:55:48 - [INFO] - [25744] - [SpawnProcess-45] - [25592] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:56:04 - [INFO] - [27312] - [SpawnProcess-46] - [28156] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:56:05 - [INFO] - [27312] - [SpawnProcess-46] - [28156] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:56:20 - [INFO] - [24740] - [SpawnProcess-47] - [10712] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:56:21 - [INFO] - [24740] - [SpawnProcess-47] - [10712] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:56:36 - [INFO] - [17280] - [SpawnProcess-48] - [6976] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:56:37 - [INFO] - [17280] - [SpawnProcess-48] - [6976] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:56:55 - [INFO] - [24312] - [SpawnProcess-49] - [11672] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:56:56 - [INFO] - [24312] - [SpawnProcess-49] - [11672] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:57:06 - [INFO] - [22296] - [SpawnProcess-50] - [24500] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:57:07 - [INFO] - [22296] - [SpawnProcess-50] - [24500] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:57:17 - [INFO] - [14512] - [SpawnProcess-51] - [25884] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:57:17 - [INFO] - [14512] - [SpawnProcess-51] - [25884] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:57:28 - [INFO] - [6156] - [SpawnProcess-52] - [2996] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:57:29 - [INFO] - [6156] - [SpawnProcess-52] - [2996] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:57:46 - [INFO] - [8408] - [SpawnProcess-53] - [22996] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:57:47 - [INFO] - [8408] - [SpawnProcess-53] - [22996] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:57:56 - [INFO] - [22348] - [SpawnProcess-54] - [27952] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:57:57 - [INFO] - [22348] - [SpawnProcess-54] - [27952] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:58:12 - [INFO] - [13132] - [SpawnProcess-55] - [1552] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:58:13 - [INFO] - [13132] - [SpawnProcess-55] - [1552] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:58:26 - [INFO] - [3168] - [SpawnProcess-56] - [26232] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:58:27 - [INFO] - [3168] - [SpawnProcess-56] - [26232] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:58:37 - [INFO] - [23836] - [SpawnProcess-57] - [16536] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:58:37 - [INFO] - [23836] - [SpawnProcess-57] - [16536] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:58:47 - [INFO] - [25548] - [SpawnProcess-58] - [10800] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:58:47 - [INFO] - [25548] - [SpawnProcess-58] - [10800] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:58:57 - [INFO] - [16740] - [SpawnProcess-59] - [27932] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:58:57 - [INFO] - [16740] - [SpawnProcess-59] - [27932] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-13 10:59:07 - [INFO] - [17644] - [SpawnProcess-60] - [19960] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-13 10:59:07 - [INFO] - [17644] - [SpawnProcess-60] - [19960] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-16 18:11:40 - [INFO] - [333436] - [MainProcess] - [129887440842880] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-16 18:11:40 - [INFO] - [333436] - [MainProcess] - [129887440842880] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-16 18:19:48 - [INFO] - [334393] - [MainProcess] - [126061662232704] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-16 18:19:48 - [INFO] - [334393] - [MainProcess] - [126061662232704] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-16 18:29:57 - [INFO] - [334861] - [MainProcess] - [139933988253824] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-16 18:29:57 - [INFO] - [334861] - [MainProcess] - [139933988253824] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-16 18:37:34 - [INFO] - [335726] - [MainProcess] - [123134042980480] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-16 18:37:34 - [INFO] - [335726] - [MainProcess] - [123134042980480] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-17 06:07:20 - [INFO] - [354287] - [MainProcess] - [140018654720128] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-17 06:07:20 - [INFO] - [354287] - [MainProcess] - [140018654720128] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-17 07:22:31 - [INFO] - [355868] - [MainProcess] - [139431688351872] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-17 07:22:31 - [INFO] - [355868] - [MainProcess] - [139431688351872] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-17 09:02:29 - [INFO] - [358420] - [MainProcess] - [133796726497408] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-17 09:02:29 - [INFO] - [358420] - [MainProcess] - [133796726497408] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-17 09:09:58 - [INFO] - [358420] - [MainProcess] - [133796726497408] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:44 - Starting clustering pipeline
+2026-06-17 09:09:58 - [INFO] - [358420] - [MainProcess] - [133796726497408] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:48 - Initializing data preparation
+2026-06-17 09:09:58 - [INFO] - [358420] - [MainProcess] - [133796726497408] - [MainThread] - prepare_data:prepare_data:__init__:51 - Initializing ClusteringDataPreparation
+2026-06-17 09:09:58 - [INFO] - [358420] - [MainProcess] - [133796726497408] - [MainThread] - prepare_data:prepare_data:__init__:63 - Successfully initialized database connections
+2026-06-17 09:09:58 - [INFO] - [358420] - [MainProcess] - [133796726497408] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:55 - Loading source data from ODHSI
+2026-06-17 09:09:58 - [INFO] - [358420] - [MainProcess] - [133796726497408] - [MainThread] - prepare_data:prepare_data:load_source_data:72 - Loading source data from ODHSI
+2026-06-17 09:09:58 - [INFO] - [358420] - [MainProcess] - [133796726497408] - [MainThread] - prepare_data:prepare_data:load_source_data:74 - Loading ODHSI data from [condition_occurrence] and [person] tables
+2026-06-17 09:10:02 - [INFO] - [358420] - [MainProcess] - [133796726497408] - [MainThread] - prepare_data:prepare_data:load_source_data:80 - Successfully loaded source data
+2026-06-17 09:10:02 - [INFO] - [358420] - [MainProcess] - [133796726497408] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:58 - Transforming data for clustering
+2026-06-17 09:10:02 - [INFO] - [358420] - [MainProcess] - [133796726497408] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:94 - Starting data preparation for clustering
+2026-06-17 09:10:02 - [INFO] - [358420] - [MainProcess] - [133796726497408] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:96 - Extracting conditions and patient data
+2026-06-17 09:10:02 - [INFO] - [358420] - [MainProcess] - [133796726497408] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:108 - Using all available condition_occurrence rows for clustering features
+2026-06-17 09:10:02 - [INFO] - [358420] - [MainProcess] - [133796726497408] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:113 - Cleaning and splitting condition values
+2026-06-17 09:10:02 - [INFO] - [358420] - [MainProcess] - [133796726497408] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:120 - Cleaning up values and removing duplicates
+2026-06-17 09:10:02 - [INFO] - [358420] - [MainProcess] - [133796726497408] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:128 - Removing null values
+2026-06-17 09:10:02 - [INFO] - [358420] - [MainProcess] - [133796726497408] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:134 - Creating binary indicators
+2026-06-17 09:10:02 - [INFO] - [358420] - [MainProcess] - [133796726497408] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:138 - Transforming data to wide format
+2026-06-17 09:10:02 - [INFO] - [358420] - [MainProcess] - [133796726497408] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:148 - Performing final data formatting and merging
+2026-06-17 09:10:02 - [INFO] - [358420] - [MainProcess] - [133796726497408] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:165 - Successfully prepared clustering data with 9456 records
+2026-06-17 09:10:02 - [INFO] - [358420] - [MainProcess] - [133796726497408] - [MainThread] - prepare_data:prepare_data:save_transformed_data:176 - Saving transformed data to clustering database
+2026-06-17 09:10:02 - [DEBUG] - [358420] - [MainProcess] - [133796726497408] - [MainThread] - prepare_data:prepare_data:save_transformed_data:202 - Final column names: ['person_id', 'A04', 'A31', 'A40', 'A41', 'A48', 'A49', 'A63', 'B00', 'B02'] ...
+2026-06-17 09:10:02 - [INFO] - [358420] - [MainProcess] - [133796726497408] - [MainThread] - prepare_data:prepare_data:save_transformed_data:203 - Total columns to save: 600
+2026-06-17 09:11:22 - [INFO] - [358420] - [MainProcess] - [133796726497408] - [MainThread] - prepare_data:prepare_data:save_transformed_data:215 - Successfully saved 9456 records to clustering database
+2026-06-17 09:11:22 - [INFO] - [358420] - [MainProcess] - [133796726497408] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:63 - Starting clustering analysis in mode [reassign_all]
+2026-06-17 09:11:22 - [INFO] - [358420] - [MainProcess] - [133796726497408] - [MainThread] - cluster_data:cluster_data:__init__:67 - Initializing DataClustering
+2026-06-17 09:11:22 - [INFO] - [358420] - [MainProcess] - [133796726497408] - [MainThread] - cluster_data:cluster_data:__init__:85 - Successfully initialized clustering setup
+2026-06-17 09:11:22 - [INFO] - [358420] - [MainProcess] - [133796726497408] - [MainThread] - cluster_data:cluster_data:run_clustering_analysis:427 - Starting clustering analysis
+2026-06-17 09:11:22 - [INFO] - [358420] - [MainProcess] - [133796726497408] - [MainThread] - cluster_data:cluster_data:reassign_all_patients:301 - Reassigning clusters for all current patients using saved model artifacts
+2026-06-17 09:11:22 - [INFO] - [358420] - [MainProcess] - [133796726497408] - [MainThread] - cluster_data:cluster_data:_load_model_artifacts:202 - Loaded KModes model artifacts from [/data/Aidwise/pipeline/deliverables/clustering/model]
+2026-06-17 09:11:24 - [INFO] - [358420] - [MainProcess] - [133796726497408] - [MainThread] - cluster_data:cluster_data:_save_patient_clusters:336 - Saving patient cluster mapping to [patient_clusters] table
+2026-06-17 09:11:24 - [INFO] - [358420] - [MainProcess] - [133796726497408] - [MainThread] - cluster_data:cluster_data:_save_cluster_results:351 - Saving clustering Results to [clustering_results] table
+2026-06-17 09:11:24 - [INFO] - [358420] - [MainProcess] - [133796726497408] - [MainThread] - cluster_data:cluster_data:reassign_all_patients:330 - Reassigned clusters for [9446] patients
+2026-06-17 09:11:24 - [INFO] - [358420] - [MainProcess] - [133796726497408] - [MainThread] - cluster_data:cluster_data:run_clustering_analysis:455 - Completed clustering analysis
+2026-06-17 09:11:24 - [INFO] - [358420] - [MainProcess] - [133796726497408] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:67 - Clustering pipeline completed successfully
+2026-06-18 09:01:52 - [INFO] - [384877] - [MainProcess] - [128055178932352] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-18 09:01:52 - [INFO] - [384877] - [MainProcess] - [128055178932352] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-18 11:30:53 - [INFO] - [406492] - [MainProcess] - [131728610578560] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-18 11:30:53 - [INFO] - [406492] - [MainProcess] - [131728610578560] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-18 11:51:06 - [INFO] - [407912] - [MainProcess] - [131749979754624] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-18 11:51:06 - [INFO] - [407912] - [MainProcess] - [131749979754624] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-18 11:59:07 - [INFO] - [407912] - [MainProcess] - [131749979754624] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:44 - Starting clustering pipeline
+2026-06-18 11:59:07 - [INFO] - [407912] - [MainProcess] - [131749979754624] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:48 - Initializing data preparation
+2026-06-18 11:59:07 - [INFO] - [407912] - [MainProcess] - [131749979754624] - [MainThread] - prepare_data:prepare_data:__init__:51 - Initializing ClusteringDataPreparation
+2026-06-18 11:59:07 - [INFO] - [407912] - [MainProcess] - [131749979754624] - [MainThread] - prepare_data:prepare_data:__init__:63 - Successfully initialized database connections
+2026-06-18 11:59:07 - [INFO] - [407912] - [MainProcess] - [131749979754624] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:55 - Loading source data from ODHSI
+2026-06-18 11:59:07 - [INFO] - [407912] - [MainProcess] - [131749979754624] - [MainThread] - prepare_data:prepare_data:load_source_data:72 - Loading source data from ODHSI
+2026-06-18 11:59:07 - [INFO] - [407912] - [MainProcess] - [131749979754624] - [MainThread] - prepare_data:prepare_data:load_source_data:74 - Loading ODHSI data from [condition_occurrence] and [person] tables
+2026-06-18 11:59:11 - [INFO] - [407912] - [MainProcess] - [131749979754624] - [MainThread] - prepare_data:prepare_data:load_source_data:80 - Successfully loaded source data
+2026-06-18 11:59:11 - [INFO] - [407912] - [MainProcess] - [131749979754624] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:58 - Transforming data for clustering
+2026-06-18 11:59:11 - [INFO] - [407912] - [MainProcess] - [131749979754624] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:94 - Starting data preparation for clustering
+2026-06-18 11:59:11 - [INFO] - [407912] - [MainProcess] - [131749979754624] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:96 - Extracting conditions and patient data
+2026-06-18 11:59:11 - [INFO] - [407912] - [MainProcess] - [131749979754624] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:108 - Using all available condition_occurrence rows for clustering features
+2026-06-18 11:59:11 - [INFO] - [407912] - [MainProcess] - [131749979754624] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:113 - Cleaning and splitting condition values
+2026-06-18 11:59:11 - [INFO] - [407912] - [MainProcess] - [131749979754624] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:120 - Cleaning up values and removing duplicates
+2026-06-18 11:59:11 - [INFO] - [407912] - [MainProcess] - [131749979754624] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:128 - Removing null values
+2026-06-18 11:59:11 - [INFO] - [407912] - [MainProcess] - [131749979754624] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:134 - Creating binary indicators
+2026-06-18 11:59:11 - [INFO] - [407912] - [MainProcess] - [131749979754624] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:138 - Transforming data to wide format
+2026-06-18 11:59:11 - [INFO] - [407912] - [MainProcess] - [131749979754624] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:148 - Performing final data formatting and merging
+2026-06-18 11:59:11 - [INFO] - [407912] - [MainProcess] - [131749979754624] - [MainThread] - prepare_data:prepare_data:prepare_data_for_clustering:165 - Successfully prepared clustering data with 9456 records
+2026-06-18 11:59:11 - [INFO] - [407912] - [MainProcess] - [131749979754624] - [MainThread] - prepare_data:prepare_data:save_transformed_data:176 - Saving transformed data to clustering database
+2026-06-18 11:59:11 - [DEBUG] - [407912] - [MainProcess] - [131749979754624] - [MainThread] - prepare_data:prepare_data:save_transformed_data:202 - Final column names: ['person_id', 'A04', 'A31', 'A40', 'A41', 'A48', 'A49', 'A63', 'B00', 'B02'] ...
+2026-06-18 11:59:11 - [INFO] - [407912] - [MainProcess] - [131749979754624] - [MainThread] - prepare_data:prepare_data:save_transformed_data:203 - Total columns to save: 608
+2026-06-18 12:00:36 - [INFO] - [407912] - [MainProcess] - [131749979754624] - [MainThread] - prepare_data:prepare_data:save_transformed_data:215 - Successfully saved 9456 records to clustering database
+2026-06-18 12:00:36 - [INFO] - [407912] - [MainProcess] - [131749979754624] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:63 - Starting clustering analysis in mode [reassign_all]
+2026-06-18 12:00:36 - [INFO] - [407912] - [MainProcess] - [131749979754624] - [MainThread] - cluster_data:cluster_data:__init__:67 - Initializing DataClustering
+2026-06-18 12:00:36 - [INFO] - [407912] - [MainProcess] - [131749979754624] - [MainThread] - cluster_data:cluster_data:__init__:85 - Successfully initialized clustering setup
+2026-06-18 12:00:36 - [INFO] - [407912] - [MainProcess] - [131749979754624] - [MainThread] - cluster_data:cluster_data:run_clustering_analysis:427 - Starting clustering analysis
+2026-06-18 12:00:36 - [INFO] - [407912] - [MainProcess] - [131749979754624] - [MainThread] - cluster_data:cluster_data:reassign_all_patients:301 - Reassigning clusters for all current patients using saved model artifacts
+2026-06-18 12:00:36 - [INFO] - [407912] - [MainProcess] - [131749979754624] - [MainThread] - cluster_data:cluster_data:_load_model_artifacts:202 - Loaded KModes model artifacts from [/data/Aidwise/pipeline/deliverables/clustering/model]
+2026-06-18 12:00:36 - [INFO] - [407912] - [MainProcess] - [131749979754624] - [MainThread] - cluster_data:cluster_data:_align_features_to_metadata:222 - Dropping [8] unseen clustering feature columns during assignment
+2026-06-18 12:00:38 - [INFO] - [407912] - [MainProcess] - [131749979754624] - [MainThread] - cluster_data:cluster_data:_save_patient_clusters:336 - Saving patient cluster mapping to [patient_clusters] table
+2026-06-18 12:00:39 - [INFO] - [407912] - [MainProcess] - [131749979754624] - [MainThread] - cluster_data:cluster_data:_save_cluster_results:351 - Saving clustering Results to [clustering_results] table
+2026-06-18 12:00:39 - [INFO] - [407912] - [MainProcess] - [131749979754624] - [MainThread] - cluster_data:cluster_data:reassign_all_patients:330 - Reassigned clusters for [9446] patients
+2026-06-18 12:00:39 - [INFO] - [407912] - [MainProcess] - [131749979754624] - [MainThread] - cluster_data:cluster_data:run_clustering_analysis:455 - Completed clustering analysis
+2026-06-18 12:00:39 - [INFO] - [407912] - [MainProcess] - [131749979754624] - [MainThread] - run_clustering:run_clustering:run_clustering_pipeline:67 - Clustering pipeline completed successfully
+2026-06-19 11:32:29 - [INFO] - [443143] - [MainProcess] - [130471339282560] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-19 11:32:29 - [INFO] - [443143] - [MainProcess] - [130471339282560] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-21 11:35:16 - [INFO] - [488430] - [MainProcess] - [133699534532736] - [MainThread] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-21 11:35:17 - [INFO] - [488430] - [MainProcess] - [133699534532736] - [MainThread] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-24 06:06:50 - [INFO] - [597200] - [SpawnProcess-14] - [133181260072640] - [pipeline-refresh-demo] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-24 06:06:50 - [INFO] - [597200] - [SpawnProcess-14] - [133181260072640] - [pipeline-refresh-demo] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-24 06:32:03 - [INFO] - [601074] - [SpawnProcess-1] - [123757369390784] - [pipeline-refresh-demo] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-24 06:32:03 - [INFO] - [601074] - [SpawnProcess-1] - [123757369390784] - [pipeline-refresh-demo] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-24 06:46:47 - [INFO] - [602977] - [SpawnProcess-7] - [128487159490240] - [pipeline-refresh-demo] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-24 06:46:48 - [INFO] - [602977] - [SpawnProcess-7] - [128487159490240] - [pipeline-refresh-demo] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-24 06:52:23 - [INFO] - [603811] - [SpawnProcess-10] - [135037900658368] - [pipeline-refresh-demo] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-24 06:52:23 - [INFO] - [603811] - [SpawnProcess-10] - [135037900658368] - [pipeline-refresh-demo] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-24 07:00:34 - [INFO] - [603811] - [SpawnProcess-10] - [135037900658368] - [pipeline-refresh-demo] - run_clustering:run_clustering:run_clustering_pipeline:44 - Starting clustering pipeline
+2026-06-24 07:00:34 - [INFO] - [603811] - [SpawnProcess-10] - [135037900658368] - [pipeline-refresh-demo] - run_clustering:run_clustering:run_clustering_pipeline:48 - Initializing data preparation
+2026-06-24 07:00:34 - [INFO] - [603811] - [SpawnProcess-10] - [135037900658368] - [pipeline-refresh-demo] - prepare_data:prepare_data:__init__:51 - Initializing ClusteringDataPreparation
+2026-06-24 07:00:34 - [INFO] - [603811] - [SpawnProcess-10] - [135037900658368] - [pipeline-refresh-demo] - prepare_data:prepare_data:__init__:63 - Successfully initialized database connections
+2026-06-24 07:00:34 - [INFO] - [603811] - [SpawnProcess-10] - [135037900658368] - [pipeline-refresh-demo] - run_clustering:run_clustering:run_clustering_pipeline:55 - Loading source data from ODHSI
+2026-06-24 07:00:34 - [INFO] - [603811] - [SpawnProcess-10] - [135037900658368] - [pipeline-refresh-demo] - prepare_data:prepare_data:load_source_data:72 - Loading source data from ODHSI
+2026-06-24 07:00:34 - [INFO] - [603811] - [SpawnProcess-10] - [135037900658368] - [pipeline-refresh-demo] - prepare_data:prepare_data:load_source_data:74 - Loading ODHSI data from [condition_occurrence] and [person] tables
+2026-06-24 07:00:38 - [INFO] - [603811] - [SpawnProcess-10] - [135037900658368] - [pipeline-refresh-demo] - prepare_data:prepare_data:load_source_data:80 - Successfully loaded source data
+2026-06-24 07:00:38 - [INFO] - [603811] - [SpawnProcess-10] - [135037900658368] - [pipeline-refresh-demo] - run_clustering:run_clustering:run_clustering_pipeline:58 - Transforming data for clustering
+2026-06-24 07:00:38 - [INFO] - [603811] - [SpawnProcess-10] - [135037900658368] - [pipeline-refresh-demo] - prepare_data:prepare_data:prepare_data_for_clustering:94 - Starting data preparation for clustering
+2026-06-24 07:00:38 - [INFO] - [603811] - [SpawnProcess-10] - [135037900658368] - [pipeline-refresh-demo] - prepare_data:prepare_data:prepare_data_for_clustering:96 - Extracting conditions and patient data
+2026-06-24 07:00:38 - [INFO] - [603811] - [SpawnProcess-10] - [135037900658368] - [pipeline-refresh-demo] - prepare_data:prepare_data:prepare_data_for_clustering:108 - Using all available condition_occurrence rows for clustering features
+2026-06-24 07:00:38 - [INFO] - [603811] - [SpawnProcess-10] - [135037900658368] - [pipeline-refresh-demo] - prepare_data:prepare_data:prepare_data_for_clustering:113 - Cleaning and splitting condition values
+2026-06-24 07:00:38 - [INFO] - [603811] - [SpawnProcess-10] - [135037900658368] - [pipeline-refresh-demo] - prepare_data:prepare_data:prepare_data_for_clustering:120 - Cleaning up values and removing duplicates
+2026-06-24 07:00:39 - [INFO] - [603811] - [SpawnProcess-10] - [135037900658368] - [pipeline-refresh-demo] - prepare_data:prepare_data:prepare_data_for_clustering:128 - Removing null values
+2026-06-24 07:00:39 - [INFO] - [603811] - [SpawnProcess-10] - [135037900658368] - [pipeline-refresh-demo] - prepare_data:prepare_data:prepare_data_for_clustering:134 - Creating binary indicators
+2026-06-24 07:00:39 - [INFO] - [603811] - [SpawnProcess-10] - [135037900658368] - [pipeline-refresh-demo] - prepare_data:prepare_data:prepare_data_for_clustering:138 - Transforming data to wide format
+2026-06-24 07:00:39 - [INFO] - [603811] - [SpawnProcess-10] - [135037900658368] - [pipeline-refresh-demo] - prepare_data:prepare_data:prepare_data_for_clustering:148 - Performing final data formatting and merging
+2026-06-24 07:00:39 - [INFO] - [603811] - [SpawnProcess-10] - [135037900658368] - [pipeline-refresh-demo] - prepare_data:prepare_data:prepare_data_for_clustering:165 - Successfully prepared clustering data with 9456 records
+2026-06-24 07:00:39 - [INFO] - [603811] - [SpawnProcess-10] - [135037900658368] - [pipeline-refresh-demo] - prepare_data:prepare_data:save_transformed_data:176 - Saving transformed data to clustering database
+2026-06-24 07:00:39 - [DEBUG] - [603811] - [SpawnProcess-10] - [135037900658368] - [pipeline-refresh-demo] - prepare_data:prepare_data:save_transformed_data:202 - Final column names: ['person_id', 'A04', 'A31', 'A40', 'A41', 'A48', 'A49', 'A63', 'B00', 'B02'] ...
+2026-06-24 07:00:39 - [INFO] - [603811] - [SpawnProcess-10] - [135037900658368] - [pipeline-refresh-demo] - prepare_data:prepare_data:save_transformed_data:203 - Total columns to save: 605
+2026-06-24 07:01:58 - [INFO] - [603811] - [SpawnProcess-10] - [135037900658368] - [pipeline-refresh-demo] - prepare_data:prepare_data:save_transformed_data:215 - Successfully saved 9456 records to clustering database
+2026-06-24 07:01:58 - [INFO] - [603811] - [SpawnProcess-10] - [135037900658368] - [pipeline-refresh-demo] - run_clustering:run_clustering:run_clustering_pipeline:63 - Starting clustering analysis in mode [reassign_all]
+2026-06-24 07:01:58 - [INFO] - [603811] - [SpawnProcess-10] - [135037900658368] - [pipeline-refresh-demo] - cluster_data:cluster_data:__init__:67 - Initializing DataClustering
+2026-06-24 07:01:58 - [INFO] - [603811] - [SpawnProcess-10] - [135037900658368] - [pipeline-refresh-demo] - cluster_data:cluster_data:__init__:85 - Successfully initialized clustering setup
+2026-06-24 07:01:58 - [INFO] - [603811] - [SpawnProcess-10] - [135037900658368] - [pipeline-refresh-demo] - cluster_data:cluster_data:run_clustering_analysis:427 - Starting clustering analysis
+2026-06-24 07:01:58 - [INFO] - [603811] - [SpawnProcess-10] - [135037900658368] - [pipeline-refresh-demo] - cluster_data:cluster_data:reassign_all_patients:301 - Reassigning clusters for all current patients using saved model artifacts
+2026-06-24 07:01:58 - [INFO] - [603811] - [SpawnProcess-10] - [135037900658368] - [pipeline-refresh-demo] - cluster_data:cluster_data:_load_model_artifacts:202 - Loaded KModes model artifacts from [/data/Aidwise/pipeline/deliverables/clustering/model]
+2026-06-24 07:01:58 - [INFO] - [603811] - [SpawnProcess-10] - [135037900658368] - [pipeline-refresh-demo] - cluster_data:cluster_data:_align_features_to_metadata:222 - Dropping [5] unseen clustering feature columns during assignment
+2026-06-24 07:02:00 - [INFO] - [603811] - [SpawnProcess-10] - [135037900658368] - [pipeline-refresh-demo] - cluster_data:cluster_data:_save_patient_clusters:336 - Saving patient cluster mapping to [patient_clusters] table
+2026-06-24 07:02:01 - [INFO] - [603811] - [SpawnProcess-10] - [135037900658368] - [pipeline-refresh-demo] - cluster_data:cluster_data:_save_cluster_results:351 - Saving clustering Results to [clustering_results] table
+2026-06-24 07:02:01 - [INFO] - [603811] - [SpawnProcess-10] - [135037900658368] - [pipeline-refresh-demo] - cluster_data:cluster_data:reassign_all_patients:330 - Reassigned clusters for [9446] patients
+2026-06-24 07:02:01 - [INFO] - [603811] - [SpawnProcess-10] - [135037900658368] - [pipeline-refresh-demo] - cluster_data:cluster_data:run_clustering_analysis:455 - Completed clustering analysis
+2026-06-24 07:02:01 - [INFO] - [603811] - [SpawnProcess-10] - [135037900658368] - [pipeline-refresh-demo] - run_clustering:run_clustering:run_clustering_pipeline:67 - Clustering pipeline completed successfully
+2026-06-24 07:16:26 - [INFO] - [611121] - [SpawnProcess-12] - [130163643246272] - [pipeline-refresh-demo] - prepare_data:prepare_data:<module>:20 - Logging setup complete!
+2026-06-24 07:16:26 - [INFO] - [611121] - [SpawnProcess-12] - [130163643246272] - [pipeline-refresh-demo] - run_clustering:run_clustering:<module>:18 - Logging setup complete!
+2026-06-24 07:24:50 - [INFO] - [611121] - [SpawnProcess-12] - [130163643246272] - [pipeline-refresh-demo] - run_clustering:run_clustering:run_clustering_pipeline:44 - Starting clustering pipeline
+2026-06-24 07:24:50 - [INFO] - [611121] - [SpawnProcess-12] - [130163643246272] - [pipeline-refresh-demo] - run_clustering:run_clustering:run_clustering_pipeline:48 - Initializing data preparation
+2026-06-24 07:24:50 - [INFO] - [611121] - [SpawnProcess-12] - [130163643246272] - [pipeline-refresh-demo] - prepare_data:prepare_data:__init__:51 - Initializing ClusteringDataPreparation
+2026-06-24 07:24:50 - [INFO] - [611121] - [SpawnProcess-12] - [130163643246272] - [pipeline-refresh-demo] - prepare_data:prepare_data:__init__:63 - Successfully initialized database connections
+2026-06-24 07:24:50 - [INFO] - [611121] - [SpawnProcess-12] - [130163643246272] - [pipeline-refresh-demo] - run_clustering:run_clustering:run_clustering_pipeline:55 - Loading source data from ODHSI
+2026-06-24 07:24:50 - [INFO] - [611121] - [SpawnProcess-12] - [130163643246272] - [pipeline-refresh-demo] - prepare_data:prepare_data:load_source_data:72 - Loading source data from ODHSI
+2026-06-24 07:24:50 - [INFO] - [611121] - [SpawnProcess-12] - [130163643246272] - [pipeline-refresh-demo] - prepare_data:prepare_data:load_source_data:74 - Loading ODHSI data from [condition_occurrence] and [person] tables
+2026-06-24 07:24:54 - [INFO] - [611121] - [SpawnProcess-12] - [130163643246272] - [pipeline-refresh-demo] - prepare_data:prepare_data:load_source_data:80 - Successfully loaded source data
+2026-06-24 07:24:54 - [INFO] - [611121] - [SpawnProcess-12] - [130163643246272] - [pipeline-refresh-demo] - run_clustering:run_clustering:run_clustering_pipeline:58 - Transforming data for clustering
+2026-06-24 07:24:54 - [INFO] - [611121] - [SpawnProcess-12] - [130163643246272] - [pipeline-refresh-demo] - prepare_data:prepare_data:prepare_data_for_clustering:94 - Starting data preparation for clustering
+2026-06-24 07:24:54 - [INFO] - [611121] - [SpawnProcess-12] - [130163643246272] - [pipeline-refresh-demo] - prepare_data:prepare_data:prepare_data_for_clustering:96 - Extracting conditions and patient data
+2026-06-24 07:24:54 - [INFO] - [611121] - [SpawnProcess-12] - [130163643246272] - [pipeline-refresh-demo] - prepare_data:prepare_data:prepare_data_for_clustering:108 - Using all available condition_occurrence rows for clustering features
+2026-06-24 07:24:54 - [INFO] - [611121] - [SpawnProcess-12] - [130163643246272] - [pipeline-refresh-demo] - prepare_data:prepare_data:prepare_data_for_clustering:113 - Cleaning and splitting condition values
+2026-06-24 07:24:54 - [INFO] - [611121] - [SpawnProcess-12] - [130163643246272] - [pipeline-refresh-demo] - prepare_data:prepare_data:prepare_data_for_clustering:120 - Cleaning up values and removing duplicates
+2026-06-24 07:24:54 - [INFO] - [611121] - [SpawnProcess-12] - [130163643246272] - [pipeline-refresh-demo] - prepare_data:prepare_data:prepare_data_for_clustering:128 - Removing null values
+2026-06-24 07:24:54 - [INFO] - [611121] - [SpawnProcess-12] - [130163643246272] - [pipeline-refresh-demo] - prepare_data:prepare_data:prepare_data_for_clustering:134 - Creating binary indicators
+2026-06-24 07:24:54 - [INFO] - [611121] - [SpawnProcess-12] - [130163643246272] - [pipeline-refresh-demo] - prepare_data:prepare_data:prepare_data_for_clustering:138 - Transforming data to wide format
+2026-06-24 07:24:54 - [INFO] - [611121] - [SpawnProcess-12] - [130163643246272] - [pipeline-refresh-demo] - prepare_data:prepare_data:prepare_data_for_clustering:148 - Performing final data formatting and merging
+2026-06-24 07:24:55 - [INFO] - [611121] - [SpawnProcess-12] - [130163643246272] - [pipeline-refresh-demo] - prepare_data:prepare_data:prepare_data_for_clustering:165 - Successfully prepared clustering data with 9456 records
+2026-06-24 07:24:55 - [INFO] - [611121] - [SpawnProcess-12] - [130163643246272] - [pipeline-refresh-demo] - prepare_data:prepare_data:save_transformed_data:176 - Saving transformed data to clustering database
+2026-06-24 07:24:55 - [DEBUG] - [611121] - [SpawnProcess-12] - [130163643246272] - [pipeline-refresh-demo] - prepare_data:prepare_data:save_transformed_data:202 - Final column names: ['person_id', 'A04', 'A31', 'A40', 'A41', 'A48', 'A49', 'A63', 'B00', 'B02'] ...
+2026-06-24 07:24:55 - [INFO] - [611121] - [SpawnProcess-12] - [130163643246272] - [pipeline-refresh-demo] - prepare_data:prepare_data:save_transformed_data:203 - Total columns to save: 606
+2026-06-24 07:26:19 - [INFO] - [611121] - [SpawnProcess-12] - [130163643246272] - [pipeline-refresh-demo] - prepare_data:prepare_data:save_transformed_data:215 - Successfully saved 9456 records to clustering database
+2026-06-24 07:26:19 - [INFO] - [611121] - [SpawnProcess-12] - [130163643246272] - [pipeline-refresh-demo] - run_clustering:run_clustering:run_clustering_pipeline:63 - Starting clustering analysis in mode [reassign_all]
+2026-06-24 07:26:19 - [INFO] - [611121] - [SpawnProcess-12] - [130163643246272] - [pipeline-refresh-demo] - cluster_data:cluster_data:__init__:67 - Initializing DataClustering
+2026-06-24 07:26:19 - [INFO] - [611121] - [SpawnProcess-12] - [130163643246272] - [pipeline-refresh-demo] - cluster_data:cluster_data:__init__:85 - Successfully initialized clustering setup
+2026-06-24 07:26:19 - [INFO] - [611121] - [SpawnProcess-12] - [130163643246272] - [pipeline-refresh-demo] - cluster_data:cluster_data:run_clustering_analysis:427 - Starting clustering analysis
+2026-06-24 07:26:19 - [INFO] - [611121] - [SpawnProcess-12] - [130163643246272] - [pipeline-refresh-demo] - cluster_data:cluster_data:reassign_all_patients:301 - Reassigning clusters for all current patients using saved model artifacts
+2026-06-24 07:26:19 - [INFO] - [611121] - [SpawnProcess-12] - [130163643246272] - [pipeline-refresh-demo] - cluster_data:cluster_data:_load_model_artifacts:202 - Loaded KModes model artifacts from [/data/Aidwise/pipeline/deliverables/clustering/model]
+2026-06-24 07:26:19 - [INFO] - [611121] - [SpawnProcess-12] - [130163643246272] - [pipeline-refresh-demo] - cluster_data:cluster_data:_align_features_to_metadata:222 - Dropping [6] unseen clustering feature columns during assignment
+2026-06-24 07:26:21 - [INFO] - [611121] - [SpawnProcess-12] - [130163643246272] - [pipeline-refresh-demo] - cluster_data:cluster_data:_save_patient_clusters:336 - Saving patient cluster mapping to [patient_clusters] table
+2026-06-24 07:26:21 - [INFO] - [611121] - [SpawnProcess-12] - [130163643246272] - [pipeline-refresh-demo] - cluster_data:cluster_data:_save_cluster_results:351 - Saving clustering Results to [clustering_results] table
+2026-06-24 07:26:21 - [INFO] - [611121] - [SpawnProcess-12] - [130163643246272] - [pipeline-refresh-demo] - cluster_data:cluster_data:reassign_all_patients:330 - Reassigned clusters for [9446] patients
+2026-06-24 07:26:21 - [INFO] - [611121] - [SpawnProcess-12] - [130163643246272] - [pipeline-refresh-demo] - cluster_data:cluster_data:run_clustering_analysis:455 - Completed clustering analysis
+2026-06-24 07:26:21 - [INFO] - [611121] - [SpawnProcess-12] - [130163643246272] - [pipeline-refresh-demo] - run_clustering:run_clustering:run_clustering_pipeline:67 - Clustering pipeline completed successfully

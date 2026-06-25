@@ -1,0 +1,264 @@
+version: 1
+disable_existing_loggers: False
+
+formatters:
+  defaultFormatter:
+    format: "\x1b[1m(%(asctime)s) - [%(levelname)s:DEF] - [%(filename)s:%(funcName)s:%(lineno)d]\x1b[0m : %(message)s"
+    datefmt: '%H:%M:%S'
+  defaultFileFormatter:
+    format: "%(asctime)s - %(levelname)s:DEF - %(filename)s:%(funcName)s:%(lineno)d - %(message)s"
+    datefmt: '%Y-%m-%d %H:%M:%S'
+  SFTPFormatter:
+    format: "\x1b[1m[%(levelname)s] - (%(asctime)s) - [%(filename_trimmed)s: %(funcName)s]\x1b[0m : %(message)s"
+    datefmt: '%H:%M:%S'
+  medicalCodesFormatter:
+    format: "\x1b[1m[%(levelname)s] - (%(asctime)s) - [%(threadName)s] - [%(filename_trimmed)s: %(funcName)s(%(lineno)d)]\x1b[0m : %(message)s"
+    datefmt: '%H:%M:%S'
+  DataProcessingFormatter:
+    format: "\x1b[1m[%(levelname)s] - (%(asctime)s) - [%(filename_trimmed)s: %(funcName)s(%(lineno)d)]\x1b[0m : %(message)s"
+    datefmt: '%H:%M:%S'
+  OnboardingFormatter:
+    format: "\x1b[1m[%(levelname)s] - (%(asctime)s) - [%(filename_trimmed)s: %(funcName)s(%(lineno)d)]\x1b[0m : %(message)s"
+    datefmt: '%H:%M:%S'
+  ClusteringFormatter:
+    format: "\x1b[1m[%(levelname)s] - (%(asctime)s) - [%(filename_trimmed)s: %(funcName)s(%(lineno)d)]\x1b[0m : %(message)s"
+    datefmt: '%H:%M:%S'
+  OddsFormatter:
+    format: "\x1b[1m[%(levelname)s] - (%(asctime)s) - [%(processName)s] - [%(filename_trimmed)s: %(funcName)s(%(lineno)d)]\x1b[0m : %(message)s"
+    datefmt: '%H:%M:%S'
+  DiseasePredictionFormatter:
+    format: "\x1b[1m[%(levelname)s] - (%(asctime)s) - [%(filename_trimmed)s: %(funcName)s(%(lineno)d)]\x1b[0m : %(message)s"
+    datefmt: '%H:%M:%S'
+  JorieFileFormatter:
+    format: '%(asctime)s - [%(levelname)s] - [%(process)d] - [%(processName)s] - [%(thread)d] - [%(threadName)s] - %(filename_trimmed)s:%(module)s:%(funcName)s:%(lineno)d - %(message)s'
+    datefmt: '%Y-%m-%d %H:%M:%S'
+  JorieFileFormatterWARNING:
+    format: '%(asctime)s - [%(levelname)s] - [%(processName)s] - [%(threadName)s] - %(filename_trimmed)s:%(module)s:%(funcName)s:%(lineno)d - %(pathname)s - %(message)s'
+    datefmt: '%Y-%m-%d %H:%M:%S'
+
+filters:
+  filename_trim_filter:
+    '()': 'config.filter.FilenameTrimFilter'
+  below_warning:
+    '()': 'config.filter.BelowWarningFilter'
+
+# Define a base rotating file handler
+baseRotatingFileHandler: &baseRotatingFileHandler
+  class: logging.handlers.RotatingFileHandler
+  maxBytes: 5242880  # 5MB
+  backupCount: 3
+  encoding: "utf-8"
+  mode: a
+
+handlers:
+  
+  defaultHandler:
+    level: INFO
+    class: logging.StreamHandler
+    formatter: defaultFormatter
+  defaultFileHandler:
+    <<: *baseRotatingFileHandler
+    level: DEBUG
+    filename: logs/other_logs/debug.log
+    formatter: defaultFileFormatter
+  
+  
+  SFTPHandler:
+    level: INFO
+    class: logging.StreamHandler
+    formatter: SFTPFormatter
+    filters: [filename_trim_filter]
+  SFTPFileHandler:
+    level: DEBUG
+    class: logging.FileHandler
+    filename: logs/sftp_logs/debug.log
+    mode: a
+    formatter: JorieFileFormatter
+    filters: [below_warning, filename_trim_filter]
+  SFTPFileHandlerWARNING:
+    level: WARNING
+    class: logging.FileHandler
+    filename: logs/sftp_logs/warning.log
+    mode: a    
+    formatter: JorieFileFormatterWARNING
+    filters: [filename_trim_filter]
+  
+  
+  MedicalCodesHandler:
+    level: INFO
+    class: logging.StreamHandler
+    formatter: medicalCodesFormatter
+    filters: [filename_trim_filter]
+  MedicalCodesFileHandler:
+    level: DEBUG
+    class: logging.FileHandler
+    filename: logs/processing_logs/debug.log
+    mode: a    
+    formatter: JorieFileFormatter
+    filters: [below_warning, filename_trim_filter]
+  MedicalCodesFileHandlerWARNING:
+    level: WARNING
+    class: logging.FileHandler
+    filename: logs/processing_logs/warning.log
+    mode: a    
+    formatter: JorieFileFormatterWARNING
+    filters: [filename_trim_filter]
+  
+
+  DataProcessingHandler:
+    level: INFO
+    class: logging.StreamHandler
+    formatter: DataProcessingFormatter
+    filters: [filename_trim_filter]
+  DataProcessingFileHandler:
+    level: DEBUG
+    class: logging.FileHandler
+    filename: logs/processing_logs/debug.log
+    mode: a
+    formatter: JorieFileFormatter
+    filters: [below_warning, filename_trim_filter]
+  DataProcessingFileHandlerWARNING:
+    level: WARNING
+    class: logging.FileHandler
+    filename: logs/processing_logs/warning.log
+    mode: a    
+    formatter: JorieFileFormatterWARNING
+    filters: [filename_trim_filter]
+  
+  
+  OnboardingHandler:
+    level: INFO
+    class: logging.StreamHandler
+    formatter: OnboardingFormatter
+    filters: [filename_trim_filter]
+  OnboardingFileHandler:
+    level: DEBUG
+    class: logging.FileHandler
+    filename: logs/onboarding_logs/debug.log
+    mode: a
+    formatter: JorieFileFormatter
+    filters: [below_warning, filename_trim_filter]
+  OnboardingFileHandlerWARNING:
+    level: WARNING
+    class: logging.FileHandler
+    filename: logs/onboarding_logs/warning.log
+    mode: a    
+    formatter: JorieFileFormatterWARNING
+    filters: [filename_trim_filter]
+
+
+  ClusteringHandler:
+    level: INFO
+    class: logging.StreamHandler
+    formatter: ClusteringFormatter
+    filters: [filename_trim_filter]
+  ClusteringFileHandler:
+    level: DEBUG
+    class: logging.FileHandler
+    filename: logs/clustering_logs/debug.log
+    mode: a
+    formatter: JorieFileFormatter
+    filters: [below_warning, filename_trim_filter]
+  ClusteringFileHandlerWARNING:
+    level: WARNING
+    class: logging.FileHandler
+    filename: logs/clustering_logs/warning.log
+    mode: a    
+    formatter: JorieFileFormatterWARNING
+    filters: [filename_trim_filter]
+
+
+  OddsHandler:
+    level: INFO
+    class: logging.StreamHandler
+    formatter: OddsFormatter
+    filters: [filename_trim_filter]
+  OddsFileHandler:
+    level: DEBUG
+    class: logging.FileHandler
+    filename: logs/diagnostic_logs/debug.log
+    mode: a
+    formatter: JorieFileFormatter
+    filters: [below_warning, filename_trim_filter]
+  OddsFileHandlerWARNING:
+    level: WARNING
+    class: logging.FileHandler
+    filename: logs/diagnostic_logs/warning.log
+    mode: a    
+    formatter: JorieFileFormatterWARNING
+    filters: [filename_trim_filter]
+
+  
+  DiseasePredictionHandler:
+    level: INFO
+    class: logging.StreamHandler
+    formatter: DiseasePredictionFormatter
+    filters: [filename_trim_filter]
+  DiseasePredictionFileHandler:
+    level: DEBUG
+    class: logging.FileHandler
+    filename: logs/disease_prediction_logs/debug.log
+    mode: a
+    formatter: JorieFileFormatter
+    filters: [below_warning, filename_trim_filter]
+  DiseasePredictionFileHandlerWARNING:
+    level: WARNING
+    class: logging.FileHandler
+    filename: logs/disease_prediction_logs/warning.log
+    mode: a    
+    formatter: JorieFileFormatterWARNING
+    filters: [filename_trim_filter]
+
+
+  GlobalDebugHandler:
+    <<: *baseRotatingFileHandler
+    level: DEBUG
+    filename: logs/global_logs/debug.log 
+    formatter: JorieFileFormatter
+    filters: [filename_trim_filter, below_warning]
+  GlobalWarningHandler:
+    <<: *baseRotatingFileHandler
+    level: WARNING
+    filename: logs/global_logs/warning.log
+    formatter: JorieFileFormatterWARNING
+    filters: [filename_trim_filter]
+  GlobalErrorHandler:
+    <<: *baseRotatingFileHandler
+    level: ERROR
+    filename: logs/global_logs/errors.log
+    formatter: JorieFileFormatterWARNING
+    filters: [filename_trim_filter]
+
+loggers:
+  "":
+    handlers: [defaultHandler, defaultFileHandler, GlobalDebugHandler, GlobalWarningHandler, GlobalErrorHandler]
+    level: DEBUG
+    propagate: True
+  SFTP:
+    handlers: [SFTPHandler, SFTPFileHandler, SFTPFileHandlerWARNING, GlobalDebugHandler, GlobalWarningHandler, GlobalErrorHandler]
+    level: DEBUG
+    propagate: False
+  MedicalCodes:
+    handlers: [MedicalCodesHandler, MedicalCodesFileHandler, MedicalCodesFileHandlerWARNING, GlobalDebugHandler, GlobalWarningHandler, GlobalErrorHandler]
+    level: DEBUG
+    propagate: False
+  DataProcessing:
+    handlers: [DataProcessingHandler, DataProcessingFileHandler, DataProcessingFileHandlerWARNING, GlobalDebugHandler, GlobalWarningHandler, GlobalErrorHandler]
+    level: DEBUG
+    propagate: False
+  Onboarding:
+    handlers: [OnboardingHandler, OnboardingFileHandler, OnboardingFileHandlerWARNING, GlobalDebugHandler, GlobalWarningHandler, GlobalErrorHandler]
+    level: DEBUG
+    propagate: False
+  Clustering:
+    handlers: [ClusteringHandler, ClusteringFileHandler, ClusteringFileHandlerWARNING, GlobalDebugHandler, GlobalWarningHandler, GlobalErrorHandler]
+    level: DEBUG
+    propagate: False
+  Odds:
+    handlers: [OddsHandler, OddsFileHandler, OddsFileHandlerWARNING, GlobalDebugHandler, GlobalWarningHandler, GlobalErrorHandler]
+    level: DEBUG
+    propagate: False
+  DiseasePrediction:
+    handlers: [DiseasePredictionHandler, DiseasePredictionFileHandler, DiseasePredictionFileHandlerWARNING, GlobalDebugHandler, GlobalWarningHandler, GlobalErrorHandler]
+    level: DEBUG
+    propagate: False

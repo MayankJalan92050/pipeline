@@ -1,0 +1,11 @@
+sftp:
+  host: ${SFTP_HOST_JORIE}
+  port: ${SFTP_PORT_JORIE}
+  username: ${SFTP_USERNAME_JORIE}
+  password: ${SFTP_PASSWORD_JORIE}
+  remote_directory: ${REMOTE_DIRECTORY_JORIE}
+
+file_processing:
+  allowed_extensions:
+    - .xlsx
+  output_directory: "data"

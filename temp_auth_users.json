@@ -1,0 +1,46 @@
+[
+  {
+    "username": "superadmin",
+    "role": "superadmin",
+    "allowed": true,
+    "access_views": [
+      "personaStudy",
+      "predictedUtilization",
+      "patientRiskAlignment",
+      "overviewReporting",
+      "patientProfile",
+      "patientProfileView"
+    ],
+    "password_hash": "pbkdf2_sha256$390000$d5c4c8303b37df87103b9cdbf1a2dcc1$aef34c8ad5d311b09f25abd22eaa42024964db6c317b48c859b7414304282dd7"
+  },
+  {
+    "username": "admin",
+    "password": "admin123",
+    "role": "admin",
+    "allowed": true,
+    "access_views": [
+      "patientRiskAlignment",
+      "patientProfile",
+      "personaStudy",
+      "overviewReporting",
+      "predictedUtilization"
+    ]
+  },
+  {
+    "username": "doctor",
+    "password": "doctor123",
+    "role": "user",
+    "allowed": true,
+    "access_views": [
+      "patientRiskAlignment",
+      "patientProfile"
+    ]
+  },
+  {
+    "username": "viewer",
+    "password": "viewer123",
+    "role": "user",
+    "allowed": true,
+    "access_views": []
+  }
+]

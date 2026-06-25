@@ -1,0 +1,62 @@
+race,category
+White or Caucasian,White
+Asian,Asian
+Hispanic or Latino,Other
+Black or African American,Black or African American
+Puerto Rican,Other
+American Indian or Alaska Native,American Indian or Alaska Native
+Patient Declined,Patient Declined
+NULL,Other
+Unknown,Other
+Other Asian,Asian
+"Hispanic or Latino, White or Caucasian",White
+"Patient Declined, White or Caucasian",Patient Declined
+Burmese,Other
+"Patient Declined, Black or African American",Patient Declined
+"Burmese, Asian",Asian
+"Korean, Puerto Rican",Asian
+"Hispanic or Latino, Mexican, Mexican American, or Chicano/a",Other
+"Hispanic or Latino, Patient Declined",Patient Declined
+"White or Caucasian, Hispanic or Latino",White
+Other,Other
+"White or Caucasian, Patient Declined",White
+Native Hawaiian or Other Pacific Islander,Native Hawaiian or Other Pacific Islander
+"White or Caucasian, White or Caucasian",White
+"Asian, Burmese",Asian
+"Patient Declined, Unknown",Patient Declined
+"Hispanic or Latino, American Indian or Alaska Native",American Indian or Alaska Native
+"American Indian or Alaska Native, White or Caucasian",American Indian or Alaska Native
+"Unknown, White or Caucasian",Other
+Middle Eastern,White
+"Asian, Black or African American",Asian
+"Native Hawaiian or Other Pacific Islander, Patient Declined",Native Hawaiian or Other Pacific Islander
+"Other Hispanic, Latino/a, or Spanish Origin",Other
+"Mexican, Mexican American, or Chicano/a",Other
+"American Indian or Alaska Native, Black or African American, Unknown, White or Caucasian",American Indian or Alaska Native
+"Black or African American, White or Caucasian",Black or African American
+"Black or African American, Other",Black or African American
+"American Indian or Alaska Native, Asian",American Indian or Alaska Native
+"Black or African American, Black or African American",Black or African American
+"American Indian or Alaska Native, Korean",American Indian or Alaska Native
+"Other Hispanic, Latino/a, or Spanish Origin, White or Caucasian",White
+Native Hawaiian,Native Hawaiian or Other Pacific Islander
+"American Indian or Alaska Native, Asian, White or Caucasian",American Indian or Alaska Native
+"Black or African American, Patient Declined",Black or African American
+Korean,Asian
+Other Pacific Islander,Other
+"Filipino, White or Caucasian",White
+"White or Caucasian, Unknown",White
+"Hispanic or Latino, Black or African American",Black or African American
+Vietnamese,Asian
+Asian Indian,Asian
+"Other, White or Caucasian",Other
+"Mexican, Mexican American, or Chicano/a, White or Caucasian",White
+"Patient Declined, Patient Declined, White or Caucasian",Patient Declined
+"White or Caucasian, Black or African American",White
+"Asian, Chinese, Japanese, Mexican, Mexican American, or Chicano/a, Middle Eastern, Other Asian, Other Hispanic, Latino/a, or Spanish Origin, Puerto Rican, Vietnamese, White or Caucasian",Asian
+"Native Hawaiian or Other Pacific Islander, White or Caucasian, White or Caucasian, White or Caucasian",Native Hawaiian or Other Pacific Islander
+"White or Caucasian, American Indian or Alaska Native",White
+"American Indian or Alaska Native, Hispanic or Latino, White or Caucasian",American Indian or Alaska Native
+Filipino,Other
+"Other Asian, White or Caucasian",Asian
+"American Indian or Alaska Native, Asian, Filipino, Hispanic or Latino, White or Caucasian",American Indian or Alaska Native

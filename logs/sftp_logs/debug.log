@@ -1,0 +1,139 @@
+2025-01-29 16:38:50 - [INFO] - [16448] - [MainProcess] - [16612] - [MainThread] - sftp_ingest:sftp_ingest:<module>:27 - Logging setup complete!
+2025-01-29 16:43:11 - [INFO] - [11760] - [MainProcess] - [14624] - [MainThread] - sftp_ingest:sftp_ingest:<module>:27 - Logging setup complete!
+2025-01-29 16:51:35 - [INFO] - [11176] - [MainProcess] - [9392] - [MainThread] - sftp_ingest:sftp_ingest:<module>:27 - Logging setup complete!
+2025-01-29 16:52:13 - [INFO] - [17012] - [MainProcess] - [11208] - [MainThread] - sftp_ingest:sftp_ingest:<module>:27 - Logging setup complete!
+2025-01-29 16:52:33 - [INFO] - [1888] - [MainProcess] - [17680] - [MainThread] - sftp_ingest:sftp_ingest:<module>:27 - Logging setup complete!
+2025-01-29 16:55:22 - [INFO] - [11332] - [MainProcess] - [4812] - [MainThread] - sftp_ingest:sftp_ingest:<module>:27 - Logging setup complete!
+2025-01-29 16:57:21 - [INFO] - [17148] - [MainProcess] - [12048] - [MainThread] - sftp_ingest:sftp_ingest:<module>:28 - Logging setup complete!
+2025-01-29 16:58:59 - [INFO] - [18800] - [MainProcess] - [8256] - [MainThread] - sftp_ingest:sftp_ingest:<module>:28 - Logging setup complete!
+2025-01-29 17:05:14 - [INFO] - [928] - [MainProcess] - [1680] - [MainThread] - sftp_ingest:sftp_ingest:<module>:28 - Logging setup complete!
+2025-01-29 17:07:04 - [INFO] - [3324] - [MainProcess] - [14624] - [MainThread] - sftp_ingest:sftp_ingest:<module>:28 - Logging setup complete!
+2025-01-29 17:07:44 - [INFO] - [18004] - [MainProcess] - [6380] - [MainThread] - sftp_ingest:sftp_ingest:<module>:28 - Logging setup complete!
+2025-01-29 17:12:54 - [INFO] - [11640] - [MainProcess] - [15736] - [MainThread] - sftp_ingest:sftp_ingest:<module>:28 - Logging setup complete!
+2025-01-29 17:13:19 - [INFO] - [8788] - [MainProcess] - [19548] - [MainThread] - sftp_ingest:sftp_ingest:<module>:28 - Logging setup complete!
+2025-01-29 17:14:42 - [INFO] - [3304] - [MainProcess] - [15368] - [MainThread] - sftp_ingest:sftp_ingest:<module>:27 - Logging setup complete!
+2025-01-29 17:22:08 - [INFO] - [340] - [MainProcess] - [15688] - [MainThread] - sftp_ingest:sftp_ingest:<module>:29 - Logging setup complete!
+2025-01-29 17:22:44 - [INFO] - [16072] - [MainProcess] - [3940] - [MainThread] - sftp_ingest:sftp_ingest:<module>:29 - Logging setup complete!
+2025-01-29 17:23:15 - [INFO] - [8652] - [MainProcess] - [17680] - [MainThread] - sftp_ingest:sftp_ingest:<module>:29 - Logging setup complete!
+2025-01-30 12:14:21 - [INFO] - [23568] - [MainProcess] - [23744] - [MainThread] - sftp_ingest:sftp_ingest:<module>:32 - Logging setup complete!
+2025-01-30 12:14:24 - [INFO] - [23568] - [MainProcess] - [23744] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:77 - Read PatientCardiology from local archive
+2025-01-30 12:14:28 - [INFO] - [23568] - [MainProcess] - [23744] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:77 - Read PatientDemo from local archive
+2025-01-30 12:14:44 - [INFO] - [23568] - [MainProcess] - [23744] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:77 - Read PatientDiagnosis from local archive
+2025-01-30 12:27:03 - [INFO] - [21804] - [MainProcess] - [21144] - [MainThread] - sftp_ingest:sftp_ingest:<module>:32 - Logging setup complete!
+2025-01-30 12:27:10 - [INFO] - [21804] - [MainProcess] - [21144] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:77 - Read PatientCardiology from local archive
+2025-01-30 12:27:13 - [INFO] - [21804] - [MainProcess] - [21144] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:77 - Read PatientDemo from local archive
+2025-01-30 12:27:29 - [INFO] - [21804] - [MainProcess] - [21144] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:77 - Read PatientDiagnosis from local archive
+2025-01-30 12:27:43 - [INFO] - [21804] - [MainProcess] - [21144] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:77 - Read PatientECG from local archive
+2025-01-30 12:27:52 - [INFO] - [21804] - [MainProcess] - [21144] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:77 - Read PatientEncounter from local archive
+2025-01-30 12:27:54 - [INFO] - [21804] - [MainProcess] - [21144] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:77 - Read PatientInsurance from local archive
+2025-01-30 12:28:52 - [INFO] - [21804] - [MainProcess] - [21144] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:77 - Read PatientLabResult from local archive
+2025-01-30 12:29:09 - [INFO] - [21804] - [MainProcess] - [21144] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:77 - Read PatientProcedure from local archive
+2025-01-30 12:29:24 - [INFO] - [21804] - [MainProcess] - [21144] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:77 - Read PatientRadiology from local archive
+2025-01-30 12:29:27 - [INFO] - [21804] - [MainProcess] - [21144] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:77 - Read PatientRx from local archive
+2025-01-30 12:29:31 - [INFO] - [21804] - [MainProcess] - [21144] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:77 - Read PatientRxOrder from local archive
+2025-01-30 12:30:53 - [INFO] - [460] - [MainProcess] - [2692] - [MainThread] - sftp_ingest:sftp_ingest:<module>:32 - Logging setup complete!
+2025-01-30 12:31:15 - [INFO] - [15328] - [MainProcess] - [3604] - [MainThread] - sftp_ingest:sftp_ingest:<module>:32 - Logging setup complete!
+2025-01-30 12:31:21 - [INFO] - [15328] - [MainProcess] - [3604] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:77 - Read PatientCardiology from local archive
+2025-01-30 12:31:24 - [INFO] - [15328] - [MainProcess] - [3604] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:77 - Read PatientDemo from local archive
+2025-01-30 12:31:50 - [INFO] - [15328] - [MainProcess] - [3604] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:77 - Read PatientDiagnosis from local archive
+2025-01-30 12:31:58 - [INFO] - [15328] - [MainProcess] - [3604] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:77 - Read PatientECG from local archive
+2025-01-30 12:32:07 - [INFO] - [15328] - [MainProcess] - [3604] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:77 - Read PatientEncounter from local archive
+2025-01-30 12:32:10 - [INFO] - [15328] - [MainProcess] - [3604] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:77 - Read PatientInsurance from local archive
+2025-01-30 12:32:54 - [INFO] - [15328] - [MainProcess] - [3604] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:77 - Read PatientLabResult from local archive
+2025-01-30 12:33:05 - [INFO] - [15328] - [MainProcess] - [3604] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:77 - Read PatientProcedure from local archive
+2025-01-30 12:33:15 - [INFO] - [15328] - [MainProcess] - [3604] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:77 - Read PatientRadiology from local archive
+2025-01-30 12:33:17 - [INFO] - [15328] - [MainProcess] - [3604] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:77 - Read PatientRx from local archive
+2025-01-30 12:33:20 - [INFO] - [15328] - [MainProcess] - [3604] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:77 - Read PatientRxOrder from local archive
+2025-01-30 16:56:37 - [INFO] - [12428] - [MainProcess] - [23384] - [MainThread] - sftp_ingest:sftp_ingest:setup_logging:28 - Successfully loaded logging configuration from file
+2025-01-30 16:56:37 - [INFO] - [12428] - [MainProcess] - [23384] - [MainThread] - sftp_ingest:sftp_ingest:<module>:35 - Logging setup complete!
+2025-01-30 16:56:37 - [INFO] - [12428] - [MainProcess] - [23384] - [MainThread] - sftp_ingest:sftp_ingest:<module>:102 - Starting main execution
+2025-01-30 16:56:37 - [INFO] - [12428] - [MainProcess] - [23384] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:52 - Starting data fetch process from source: local
+2025-01-30 16:56:37 - [DEBUG] - [12428] - [MainProcess] - [23384] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:59 - Archive directory set to: sftp\archive
+2025-01-30 16:56:37 - [INFO] - [12428] - [MainProcess] - [23384] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:85 - Reading files from local archive
+2025-01-30 16:56:37 - [INFO] - [12428] - [MainProcess] - [23384] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:88 - Found 11 Excel files in archive
+2025-01-30 16:56:37 - [DEBUG] - [12428] - [MainProcess] - [23384] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:92 - Reading file: sftp\archive\PatientCardiology.xlsx
+2025-01-30 16:56:40 - [INFO] - [12428] - [MainProcess] - [23384] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:95 - Read PatientCardiology from local archive (28639 rows)
+2025-01-30 16:56:40 - [DEBUG] - [12428] - [MainProcess] - [23384] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:92 - Reading file: sftp\archive\PatientDemo.xlsx
+2025-01-30 16:56:42 - [INFO] - [12428] - [MainProcess] - [23384] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:95 - Read PatientDemo from local archive (6779 rows)
+2025-01-30 16:56:42 - [DEBUG] - [12428] - [MainProcess] - [23384] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:92 - Reading file: sftp\archive\PatientDiagnosis.xlsx
+2025-01-30 16:56:54 - [INFO] - [12428] - [MainProcess] - [23384] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:95 - Read PatientDiagnosis from local archive (167229 rows)
+2025-01-30 16:56:54 - [DEBUG] - [12428] - [MainProcess] - [23384] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:92 - Reading file: sftp\archive\PatientECG.xlsx
+2025-01-30 16:56:59 - [INFO] - [12428] - [MainProcess] - [23384] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:95 - Read PatientECG from local archive (65273 rows)
+2025-01-30 16:56:59 - [DEBUG] - [12428] - [MainProcess] - [23384] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:92 - Reading file: sftp\archive\PatientEncounter.xlsx
+2025-01-30 16:57:02 - [INFO] - [12428] - [MainProcess] - [23384] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:95 - Read PatientEncounter from local archive (39600 rows)
+2025-01-30 16:57:02 - [DEBUG] - [12428] - [MainProcess] - [23384] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:92 - Reading file: sftp\archive\PatientInsurance.xlsx
+2025-01-30 16:57:03 - [INFO] - [12428] - [MainProcess] - [23384] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:95 - Read PatientInsurance from local archive (5629 rows)
+2025-01-30 16:57:03 - [DEBUG] - [12428] - [MainProcess] - [23384] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:92 - Reading file: sftp\archive\PatientLabResult.xlsx
+2025-01-30 16:57:34 - [INFO] - [12428] - [MainProcess] - [23384] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:95 - Read PatientLabResult from local archive (170811 rows)
+2025-01-30 16:57:34 - [DEBUG] - [12428] - [MainProcess] - [23384] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:92 - Reading file: sftp\archive\PatientProcedure.xlsx
+2025-01-30 16:57:44 - [INFO] - [12428] - [MainProcess] - [23384] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:95 - Read PatientProcedure from local archive (148210 rows)
+2025-01-30 16:57:44 - [DEBUG] - [12428] - [MainProcess] - [23384] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:92 - Reading file: sftp\archive\PatientRadiology.xlsx
+2025-01-30 16:57:54 - [INFO] - [12428] - [MainProcess] - [23384] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:95 - Read PatientRadiology from local archive (107982 rows)
+2025-01-30 16:57:54 - [DEBUG] - [12428] - [MainProcess] - [23384] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:92 - Reading file: sftp\archive\PatientRx.xlsx
+2025-01-30 16:57:56 - [INFO] - [12428] - [MainProcess] - [23384] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:95 - Read PatientRx from local archive (18257 rows)
+2025-01-30 16:57:56 - [DEBUG] - [12428] - [MainProcess] - [23384] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:92 - Reading file: sftp\archive\PatientRxOrder.xlsx
+2025-01-30 16:57:58 - [INFO] - [12428] - [MainProcess] - [23384] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:95 - Read PatientRxOrder from local archive (18088 rows)
+2025-01-30 16:57:58 - [INFO] - [12428] - [MainProcess] - [23384] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:97 - Data fetch process completed successfully
+2025-01-30 16:57:58 - [INFO] - [12428] - [MainProcess] - [23384] - [MainThread] - sftp_ingest:sftp_ingest:<module>:105 - Successfully processed 11 files
+2025-01-30 17:05:19 - [INFO] - [18156] - [MainProcess] - [23116] - [MainThread] - sftp_ingest:sftp_ingest:setup_logging:28 - Successfully loaded logging configuration from file
+2025-01-30 17:05:19 - [INFO] - [18156] - [MainProcess] - [23116] - [MainThread] - sftp_ingest:sftp_ingest:<module>:35 - Logging setup complete!
+2025-01-30 17:05:19 - [INFO] - [18156] - [MainProcess] - [23116] - [MainThread] - sftp_ingest:sftp_ingest:<module>:102 - Starting main execution
+2025-01-30 17:05:19 - [INFO] - [18156] - [MainProcess] - [23116] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:52 - Starting data fetch process from source: local
+2025-01-30 17:05:19 - [DEBUG] - [18156] - [MainProcess] - [23116] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:59 - Archive directory set to: sftp\archive
+2025-01-30 17:05:19 - [INFO] - [18156] - [MainProcess] - [23116] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:85 - Reading files from local archive
+2025-01-30 17:05:19 - [INFO] - [18156] - [MainProcess] - [23116] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:88 - Found 11 Excel files in archive
+2025-01-30 17:05:19 - [DEBUG] - [18156] - [MainProcess] - [23116] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:92 - Reading file: sftp\archive\PatientCardiology.xlsx
+2025-01-30 17:05:21 - [INFO] - [18156] - [MainProcess] - [23116] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:95 - Read [PatientCardiology] from local archive (28639 rows) [1/11]
+2025-01-30 17:05:21 - [DEBUG] - [18156] - [MainProcess] - [23116] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:92 - Reading file: sftp\archive\PatientDemo.xlsx
+2025-01-30 17:05:23 - [INFO] - [18156] - [MainProcess] - [23116] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:95 - Read [PatientDemo] from local archive (6779 rows) [2/11]
+2025-01-30 17:05:23 - [DEBUG] - [18156] - [MainProcess] - [23116] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:92 - Reading file: sftp\archive\PatientDiagnosis.xlsx
+2025-01-30 17:09:53 - [INFO] - [10748] - [MainProcess] - [19388] - [MainThread] - sftp_ingest:sftp_ingest:setup_logging:28 - Successfully loaded logging configuration from file
+2025-01-30 17:09:53 - [INFO] - [10748] - [MainProcess] - [19388] - [MainThread] - sftp_ingest:sftp_ingest:<module>:35 - Logging setup complete!
+2025-01-30 17:09:53 - [INFO] - [10748] - [MainProcess] - [19388] - [MainThread] - fill_rate_and_unique:fill_rate_and_unique:setup_logging:17 - Looking for logging config at: config\logging_config.yaml
+2025-01-30 17:09:53 - [INFO] - [10748] - [MainProcess] - [19388] - [MainThread] - fill_rate_and_unique:fill_rate_and_unique:setup_logging:23 - Successfully loaded logging configuration from file
+2025-01-30 17:09:53 - [INFO] - [10748] - [MainProcess] - [19388] - [MainThread] - fill_rate_and_unique:fill_rate_and_unique:<module>:30 - Logging setup complete!
+2025-01-30 17:10:23 - [INFO] - [20792] - [MainProcess] - [21340] - [MainThread] - sftp_ingest:sftp_ingest:setup_logging:28 - Successfully loaded logging configuration from file
+2025-01-30 17:10:23 - [INFO] - [20792] - [MainProcess] - [21340] - [MainThread] - sftp_ingest:sftp_ingest:<module>:35 - Logging setup complete!
+2025-01-30 17:10:23 - [INFO] - [20792] - [MainProcess] - [21340] - [MainThread] - fill_rate_and_unique:fill_rate_and_unique:setup_logging:17 - Looking for logging config at: config\logging_config.yaml
+2025-01-30 17:10:23 - [INFO] - [20792] - [MainProcess] - [21340] - [MainThread] - fill_rate_and_unique:fill_rate_and_unique:setup_logging:23 - Successfully loaded logging configuration from file
+2025-01-30 17:10:23 - [INFO] - [20792] - [MainProcess] - [21340] - [MainThread] - fill_rate_and_unique:fill_rate_and_unique:<module>:30 - Logging setup complete!
+2025-01-30 17:10:26 - [INFO] - [20792] - [MainProcess] - [21340] - [MainThread] - fill_rate_and_unique:fill_rate_and_unique:setup_logging:17 - Looking for logging config at: config\logging_config.yaml
+2025-01-30 17:10:26 - [INFO] - [20792] - [MainProcess] - [21340] - [MainThread] - fill_rate_and_unique:fill_rate_and_unique:setup_logging:23 - Successfully loaded logging configuration from file
+2025-01-30 17:10:26 - [INFO] - [20792] - [MainProcess] - [21340] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:52 - Starting data fetch process from source: local
+2025-01-30 17:10:26 - [DEBUG] - [20792] - [MainProcess] - [21340] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:59 - Archive directory set to: sftp\archive
+2025-01-30 17:10:26 - [INFO] - [20792] - [MainProcess] - [21340] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:85 - Reading files from local archive
+2025-01-30 17:10:26 - [INFO] - [20792] - [MainProcess] - [21340] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:88 - Found 11 Excel files in archive
+2025-01-30 17:10:26 - [DEBUG] - [20792] - [MainProcess] - [21340] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:92 - Reading file: sftp\archive\PatientCardiology.xlsx
+2025-01-30 17:10:28 - [INFO] - [20792] - [MainProcess] - [21340] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:95 - Read [PatientCardiology] from local archive (28639 rows) [1/11]
+2025-01-30 17:10:28 - [DEBUG] - [20792] - [MainProcess] - [21340] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:92 - Reading file: sftp\archive\PatientDemo.xlsx
+2025-01-30 17:10:30 - [INFO] - [20792] - [MainProcess] - [21340] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:95 - Read [PatientDemo] from local archive (6779 rows) [2/11]
+2025-01-30 17:10:30 - [DEBUG] - [20792] - [MainProcess] - [21340] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:92 - Reading file: sftp\archive\PatientDiagnosis.xlsx
+2025-01-30 17:10:43 - [INFO] - [20792] - [MainProcess] - [21340] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:95 - Read [PatientDiagnosis] from local archive (167229 rows) [3/11]
+2025-01-30 17:10:43 - [DEBUG] - [20792] - [MainProcess] - [21340] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:92 - Reading file: sftp\archive\PatientECG.xlsx
+2025-01-30 17:10:48 - [INFO] - [20792] - [MainProcess] - [21340] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:95 - Read [PatientECG] from local archive (65273 rows) [4/11]
+2025-01-30 17:10:48 - [DEBUG] - [20792] - [MainProcess] - [21340] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:92 - Reading file: sftp\archive\PatientEncounter.xlsx
+2025-01-30 17:10:52 - [INFO] - [20792] - [MainProcess] - [21340] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:95 - Read [PatientEncounter] from local archive (39600 rows) [5/11]
+2025-01-30 17:10:52 - [DEBUG] - [20792] - [MainProcess] - [21340] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:92 - Reading file: sftp\archive\PatientInsurance.xlsx
+2025-01-30 17:10:53 - [INFO] - [20792] - [MainProcess] - [21340] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:95 - Read [PatientInsurance] from local archive (5629 rows) [6/11]
+2025-01-30 17:10:53 - [DEBUG] - [20792] - [MainProcess] - [21340] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:92 - Reading file: sftp\archive\PatientLabResult.xlsx
+2025-01-30 17:18:41 - [INFO] - [2148] - [MainProcess] - [21104] - [MainThread] - sftp_ingest:sftp_ingest:setup_logging:28 - Successfully loaded logging configuration from file
+2025-01-30 17:18:41 - [INFO] - [2148] - [MainProcess] - [21104] - [MainThread] - sftp_ingest:sftp_ingest:<module>:35 - Logging setup complete!
+2025-01-30 17:18:41 - [INFO] - [2148] - [MainProcess] - [21104] - [MainThread] - fill_rate_and_unique:fill_rate_and_unique:setup_logging:17 - Looking for logging config at: config\logging_config.yaml
+2025-01-30 17:18:41 - [INFO] - [2148] - [MainProcess] - [21104] - [MainThread] - fill_rate_and_unique:fill_rate_and_unique:setup_logging:23 - Successfully loaded logging configuration from file
+2025-01-30 17:19:22 - [INFO] - [2148] - [MainProcess] - [21104] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:52 - Starting data fetch process from source: local
+2025-01-30 17:19:22 - [DEBUG] - [2148] - [MainProcess] - [21104] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:59 - Archive directory set to: sftp\archive
+2025-01-30 17:19:22 - [INFO] - [2148] - [MainProcess] - [21104] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:85 - Reading files from local archive
+2025-01-30 17:19:22 - [INFO] - [2148] - [MainProcess] - [21104] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:88 - Found 11 Excel files in archive
+2025-01-30 17:19:22 - [DEBUG] - [2148] - [MainProcess] - [21104] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:92 - Reading file: sftp\archive\PatientCardiology.xlsx
+2025-01-30 17:19:24 - [INFO] - [2148] - [MainProcess] - [21104] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:95 - Read [PatientCardiology] from local archive (28639 rows) [1/11]
+2025-01-30 17:19:24 - [DEBUG] - [2148] - [MainProcess] - [21104] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:92 - Reading file: sftp\archive\PatientDemo.xlsx
+2025-01-30 17:19:27 - [INFO] - [2148] - [MainProcess] - [21104] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:95 - Read [PatientDemo] from local archive (6779 rows) [2/11]
+2025-01-30 17:19:27 - [DEBUG] - [2148] - [MainProcess] - [21104] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:92 - Reading file: sftp\archive\PatientDiagnosis.xlsx
+2025-01-30 17:19:39 - [INFO] - [2148] - [MainProcess] - [21104] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:95 - Read [PatientDiagnosis] from local archive (167229 rows) [3/11]
+2025-01-30 17:19:39 - [DEBUG] - [2148] - [MainProcess] - [21104] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:92 - Reading file: sftp\archive\PatientECG.xlsx
+2025-01-30 17:19:44 - [INFO] - [2148] - [MainProcess] - [21104] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:95 - Read [PatientECG] from local archive (65273 rows) [4/11]
+2025-01-30 17:19:44 - [DEBUG] - [2148] - [MainProcess] - [21104] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:92 - Reading file: sftp\archive\PatientEncounter.xlsx
+2025-01-30 17:19:47 - [INFO] - [2148] - [MainProcess] - [21104] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:95 - Read [PatientEncounter] from local archive (39600 rows) [5/11]
+2025-01-30 17:19:47 - [DEBUG] - [2148] - [MainProcess] - [21104] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:92 - Reading file: sftp\archive\PatientInsurance.xlsx
+2025-01-30 17:19:48 - [INFO] - [2148] - [MainProcess] - [21104] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:95 - Read [PatientInsurance] from local archive (5629 rows) [6/11]
+2025-01-30 17:19:48 - [DEBUG] - [2148] - [MainProcess] - [21104] - [MainThread] - sftp_ingest:sftp_ingest:fetch_data:92 - Reading file: sftp\archive\PatientLabResult.xlsx
